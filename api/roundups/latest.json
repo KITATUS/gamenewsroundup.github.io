@@ -1,11 +1,11 @@
 {
-  "id": "2026-11-27",
-  "date": "2026-11-27",
+  "id": "2026-11-30",
+  "date": "2026-11-30",
   "title": "Game News Round-Up",
   "status": "published",
-  "published_at": "2026-11-26T21:47:02.840+00:00",
+  "published_at": "2026-11-29T20:42:37.536+00:00",
   "updated_at": null,
-  "summary": "Daily curated games-industry news digest for 27 November 2026.",
+  "summary": "Daily curated games-industry news digest for 30 November 2026.",
   "video": {
     "status": "none",
     "url": null,
@@ -19,13 +19,13 @@
       "label": "Game News Round-Up",
       "items": [
         {
-          "id": "75-of-rockstar-s-workers-have-voted-against-a-union-deal",
-          "title": "75% of **Rockstar**’s workers have voted against a union deal",
+          "id": "runescape-developer-jagex-confirms-data-breach-urges-players",
+          "title": "**RuneScape** developer Jagex confirms data breach, urges players to change their passwords ASAP",
           "body": null,
-          "url": "https://www.videogameschronicle.com/news/75-of-rockstars-workers-have-voted-against-unionizing/",
+          "url": "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap",
           "source": {
-            "name": "VGC",
-            "domain": "videogameschronicle.com"
+            "name": "Eurogamer",
+            "domain": "eurogamer.net"
           },
           "metadata": {
             "story_type": "confirmed",
@@ -33,29 +33,10 @@
           }
         },
         {
-          "id": "despite-being-a-code-in-a-box-gta-6-s-physical-release-broke",
-          "title": "Despite being a code in a box, **GTA 6**’s physical release broke sales records",
+          "id": "ubisoft-has-buried-500-000-of-treasure-in-the-caribbean-for",
+          "title": "**Ubisoft** has buried $500,000 of treasure in the Caribbean for a real-life Assassin's Creed Black Flag Resynced hunt",
           "body": null,
-          "url": "https://www.videogameschronicle.com/news/despite-being-a-code-in-a-box-gta-6s-physical-release-broke-sales-records/",
-          "source": {
-            "name": "VGC",
-            "domain": "videogameschronicle.com"
-          },
-          "metadata": {
-            "story_type": "confirmed",
-            "importance": "normal"
-          },
-          "bullets": [
-            "The physical edition earned £32 million in the UK in its first three days on the market",
-            "In Spain, it’s reported that GTA 6 is the most successful physical release in the country’s history",
-            "In France, one million physical copies were sold in three days"
-          ]
-        },
-        {
-          "id": "ea-s-skate-removes-some-live-service-features-from-skate-and",
-          "title": "EA's **skate.** removes some live service features from Skate and ends seasonal structure \"in favour of regular, agile content updates\"",
-          "body": null,
-          "url": "https://www.eurogamer.net/ea-removes-live-service-skate-seasons",
+          "url": "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000",
           "source": {
             "name": "Eurogamer",
             "domain": "eurogamer.net"
@@ -65,8 +46,8 @@
             "importance": "normal"
           },
           "bullets": [
-            "Seasons Are Battlepasses (skate.pass) Are Being Removed",
-            "Locations Will No Longer be Paywalled Behind the skate.pass"
+            "The hunt is open to adults in eligible countries, with entry starting at £34.99. That gets you access to every puzzle and the same chance of winning as everyone else. Collector's editions cost up to £199.99 and come with themed items and games, but Ubisoft stresses they don't give players any advantage",
+            "To win, players have to work out the treasure's exact location and submit it to the organisers. The solutions have been deposited with judicial officers Grassin & Associés."
           ]
         }
       ]
@@ -79,7 +60,53 @@
     {
       "id": "business",
       "label": "Business",
-      "items": []
+      "items": [
+        {
+          "id": "archeage-chronicles-developer-xl-games-faces-major-layoffs-a",
+          "title": "ArcheAge Chronicles developer **XL Games** faces major layoffs and possible closure after disappointing sales",
+          "body": null,
+          "url": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure",
+          "source": {
+            "name": "Eurogamer",
+            "domain": "eurogamer.net"
+          },
+          "metadata": {
+            "story_type": "confirmed",
+            "importance": "normal"
+          }
+        },
+        {
+          "id": "story-of-seasons-studio-marvelous-offering-voluntary-resigna",
+          "title": "Story of Seasons studio **Marvelous** offering voluntary resignations to reduce headcount by 65 roles",
+          "body": null,
+          "url": "https://www.gamesindustry.biz/story-of-seasons-studio-marvelous-offering-voluntary-resignations-to-reduce-headcount-by-65-roles",
+          "source": {
+            "name": "GamesIndustry.biz",
+            "domain": "gamesindustry.biz"
+          },
+          "metadata": {
+            "story_type": "confirmed",
+            "importance": "normal"
+          }
+        },
+        {
+          "id": "mastered-receives-funding-to-support-training-for-games-stud",
+          "title": "**Mastered** receives funding to support training for games studios in West of England",
+          "body": null,
+          "url": "https://www.gamesindustry.biz/mastered-receives-funding-to-support-training-for-games-studios-in-west-of-england",
+          "source": {
+            "name": "GamesIndustry.biz",
+            "domain": "gamesindustry.biz"
+          },
+          "metadata": {
+            "story_type": "confirmed",
+            "importance": "normal"
+          },
+          "bullets": [
+            "90% of funding to be covered by government, with minimum of £25,000 for devs in Bristol, Bath and North East Somerset, and South Gloucestershire"
+          ]
+        }
+      ]
     },
     {
       "id": "rumours",

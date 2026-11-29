@@ -1,6 +1,12 @@
 {
-  "day_count": 642,
+  "day_count": 643,
   "days": [
+    {
+      "date": "2026-11-30",
+      "entities": 8,
+      "facts": 3,
+      "items": 5
+    },
     {
       "date": "2026-11-23",
       "entities": 5,
@@ -3854,13 +3860,13 @@
       "items": 7
     }
   ],
-  "entity_count": 4588,
-  "fact_count": 3037,
+  "entity_count": 4589,
+  "fact_count": 3040,
   "generated_from": "enriched/",
   "genre_totals": {
     "4x": 20,
     "action": 58,
-    "action-adventure": 1016,
+    "action-adventure": 1017,
     "action-platformer": 3,
     "action-rpg": 726,
     "adventure": 367,
@@ -3877,14 +3883,14 @@
     "hero-shooter": 76,
     "horror": 135,
     "jrpg": 142,
-    "life-sim": 102,
+    "life-sim": 103,
     "looter-shooter": 1,
     "management": 1,
     "metroidvania": 59,
     "mmo": 48,
-    "mmorpg": 81,
+    "mmorpg": 83,
     "moba": 30,
-    "open-world": 456,
+    "open-world": 457,
     "party": 96,
     "platformer": 299,
     "puzzle": 159,
@@ -3895,7 +3901,7 @@
     "rts": 40,
     "sandbox": 103,
     "shooter": 494,
-    "simulation": 348,
+    "simulation": 349,
     "social-deduction": 1,
     "soulslike": 81,
     "sports": 166,
@@ -3910,7 +3916,7 @@
     "twin-stick-shooter": 1,
     "visual-novel": 33
   },
-  "item_count": 4237,
+  "item_count": 4242,
   "metric_totals": {
     "acquisition_price": 37,
     "announce_date": 11,
@@ -3925,14 +3931,14 @@
     "event_date": 310,
     "funding_raised": 67,
     "headcount": 28,
-    "layoffs_count": 130,
+    "layoffs_count": 131,
     "lifetime_unit_sales": 77,
     "metacritic": 1,
     "operating_income": 154,
     "peak_concurrent_players": 16,
     "players_total": 76,
     "playtime_hours": 8,
-    "price": 262,
+    "price": 264,
     "price_change_pct": 21,
     "profit": 150,
     "release_date": 707,

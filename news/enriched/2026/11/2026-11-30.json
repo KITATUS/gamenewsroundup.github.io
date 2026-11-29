@@ -1,0 +1,136 @@
+{
+  "date": "2026-11-30",
+  "source_sha256": null,
+  "schema_version": 1,
+  "enricher": "claude-code/cli",
+  "items": [
+    {
+      "ref": "main_news/runescape-developer-jagex-confirms-data-breach-urges-players",
+      "entities": {
+        "games": [
+          { "id": "runescape", "name": "RuneScape", "aliases": [], "genres": ["mmorpg"], "franchise": "runescape", "inferred": true }
+        ],
+        "studios": [
+          { "id": "jagex", "name": "Jagex", "aliases": [], "publisher": null, "inferred": false }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": [],
+      "facts": [],
+      "summary": "RuneScape developer Jagex has confirmed a data breach and is urging players to change their passwords immediately."
+    },
+    {
+      "ref": "main_news/ubisoft-has-buried-500-000-of-treasure-in-the-caribbean-for",
+      "entities": {
+        "games": [
+          { "id": "assassins-creed-black-flag-resynced", "name": "Assassin's Creed Black Flag Resynced", "aliases": [], "genres": ["action-adventure", "open-world"], "franchise": "assassins-creed", "inferred": true }
+        ],
+        "studios": [],
+        "publishers": [
+          { "id": "ubisoft", "name": "Ubisoft", "aliases": [], "inferred": false }
+        ],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": [],
+      "facts": [
+        {
+          "metric": "price",
+          "value": 34.99,
+          "unit": "price",
+          "currency": "GBP",
+          "entity": "assassins-creed-black-flag-resynced-treasure-hunt",
+          "entity_type": "product",
+          "scope": "product",
+          "as_of": "2026-11-30",
+          "period": "point_in_time",
+          "direction": null,
+          "confidence": "high",
+          "quote": "entry starting at £34.99",
+          "source": { "name": "Eurogamer", "domain": "eurogamer.net", "url": "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000" }
+        },
+        {
+          "metric": "price",
+          "value": 199.99,
+          "unit": "price",
+          "currency": "GBP",
+          "entity": "assassins-creed-black-flag-resynced-treasure-hunt",
+          "entity_type": "product",
+          "scope": "product",
+          "as_of": "2026-11-30",
+          "period": "point_in_time",
+          "direction": null,
+          "confidence": "medium",
+          "quote": "Collector's editions cost up to £199.99",
+          "source": { "name": "Eurogamer", "domain": "eurogamer.net", "url": "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000" }
+        }
+      ],
+      "summary": "Ubisoft has buried $500,000 of treasure in the Caribbean for a real-life treasure hunt tied to Assassin's Creed Black Flag Resynced."
+    },
+    {
+      "ref": "business/archeage-chronicles-developer-xl-games-faces-major-layoffs-a",
+      "entities": {
+        "games": [
+          { "id": "archeage-chronicles", "name": "ArcheAge Chronicles", "aliases": [], "genres": ["mmorpg"], "franchise": "archeage", "inferred": true }
+        ],
+        "studios": [
+          { "id": "xl-games", "name": "XL Games", "aliases": [], "publisher": "kakao-games", "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["layoffs"],
+      "facts": [],
+      "summary": "ArcheAge Chronicles developer XL Games faces major layoffs and possible closure after the game's disappointing sales."
+    },
+    {
+      "ref": "business/story-of-seasons-studio-marvelous-offering-voluntary-resigna",
+      "entities": {
+        "games": [
+          { "id": "story-of-seasons", "name": "Story of Seasons", "aliases": [], "genres": ["life-sim", "simulation"], "franchise": "story-of-seasons", "inferred": true }
+        ],
+        "studios": [
+          { "id": "marvelous", "name": "Marvelous", "aliases": [], "publisher": null, "inferred": false }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["layoffs"],
+      "facts": [
+        {
+          "metric": "layoffs_count",
+          "value": 65,
+          "unit": "roles",
+          "currency": null,
+          "entity": "marvelous",
+          "entity_type": "studio",
+          "scope": "studio",
+          "as_of": "2026-11-30",
+          "period": "point_in_time",
+          "direction": null,
+          "confidence": "medium",
+          "quote": "offering voluntary resignations to reduce headcount by 65 roles",
+          "source": { "name": "GamesIndustry.biz", "domain": "gamesindustry.biz", "url": "https://www.gamesindustry.biz/story-of-seasons-studio-marvelous-offering-voluntary-resignations-to-reduce-headcount-by-65-roles" }
+        }
+      ],
+      "summary": "Story of Seasons studio Marvelous is offering voluntary resignations to reduce its headcount by 65 roles."
+    },
+    {
+      "ref": "business/mastered-receives-funding-to-support-training-for-games-stud",
+      "entities": {
+        "games": [],
+        "studios": [],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["funding-investment"],
+      "facts": [],
+      "summary": "Mastered has received funding to support training for games studios in the West of England, with the government covering 90% of costs."
+    }
+  ]
+}
