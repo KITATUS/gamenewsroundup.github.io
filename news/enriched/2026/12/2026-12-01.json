@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-01",
+  "source_sha256": null,
+  "schema_version": 1,
+  "enricher": "claude-code/cli",
+  "items": [
+    {
+      "ref": "main_news/gta-6-the-album-tops-the-billboard-200-becoming-the-first-vi",
+      "entities": {
+        "games": [
+          { "id": "grand-theft-auto-vi", "name": "Grand Theft Auto VI", "aliases": ["GTA 6"], "genres": ["action-adventure", "open-world"], "franchise": "grand-theft-auto", "inferred": true }
+        ],
+        "studios": [
+          { "id": "rockstar-games", "name": "Rockstar Games", "aliases": [], "publisher": "take-two-interactive", "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": [],
+      "facts": [
+        {
+          "metric": "chart_rank",
+          "value": 1,
+          "unit": "rank",
+          "currency": null,
+          "entity": "gta-6-the-album",
+          "entity_type": "product",
+          "scope": "product",
+          "as_of": "2026-12-01",
+          "period": "point_in_time",
+          "direction": null,
+          "confidence": "low",
+          "quote": "GTA 6 The Album tops the Billboard 200",
+          "source": { "name": "VGC", "domain": "videogameschronicle.com", "url": "https://www.videogameschronicle.com/news/gta-6-the-album-tops-the-billboard-200-becoming-the-first-video-game-soundtrack-to-even-reach-the-top-20/" }
+        }
+      ],
+      "summary": "GTA 6 The Album has topped the Billboard 200, the first video game soundtrack to reach the chart's top 20."
+    },
+    {
+      "ref": "business/spec-ops-the-line-dev-yager-files-for-bankruptcy",
+      "entities": {
+        "games": [
+          { "id": "spec-ops-the-line", "name": "Spec Ops: The Line", "aliases": ["Spec Ops The Line"], "genres": ["tps", "shooter"], "franchise": "spec-ops", "inferred": true },
+          { "id": "dune-awakening", "name": "Dune: Awakening", "aliases": [], "genres": ["survival", "mmo", "open-world"], "franchise": "dune", "inferred": true }
+        ],
+        "studios": [
+          { "id": "yager", "name": "Yager", "aliases": [], "publisher": "tencent-games", "inferred": false }
+        ],
+        "publishers": [
+          { "id": "tencent-games", "name": "Tencent Games", "aliases": [], "inferred": false }
+        ],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": [],
+      "facts": [],
+      "summary": "Yager, the German studio behind Spec Ops: The Line and majority owned by Tencent Games, has filed for bankruptcy."
+    },
+    {
+      "ref": "business/cd-projekt-red-q3-financial-results",
+      "entities": {
+        "games": [
+          { "id": "the-witcher-4", "name": "The Witcher 4", "aliases": [], "genres": ["action-rpg", "open-world"], "franchise": "the-witcher", "inferred": true },
+          { "id": "cyberpunk-2", "name": "Cyberpunk 2", "aliases": [], "genres": ["action-rpg", "open-world"], "franchise": "cyberpunk", "inferred": true }
+        ],
+        "studios": [
+          { "id": "cd-projekt-red", "name": "CD Projekt Red", "aliases": [], "publisher": "cd-projekt", "inferred": true }
+        ],
+        "publishers": [
+          { "id": "cd-projekt", "name": "CD Projekt", "aliases": [], "inferred": true }
+        ],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["earnings"],
+      "facts": [
+        {
+          "metric": "revenue",
+          "value": 208200000,
+          "unit": "currency",
+          "currency": "PLN",
+          "entity": "cd-projekt-red",
+          "entity_type": "studio",
+          "scope": "company",
+          "as_of": "2026-12-01",
+          "period": "quarterly",
+          "direction": "down",
+          "confidence": "high",
+          "quote": "Revenue: PLN 208.2 million (down 31% year-on-year)",
+          "source": { "name": "GamesIndustry.biz", "domain": "gamesindustry.biz", "url": "https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-revenue-growth-in-q3" }
+        },
+        {
+          "metric": "profit",
+          "value": 108500000,
+          "unit": "currency",
+          "currency": "PLN",
+          "entity": "cd-projekt-red",
+          "entity_type": "studio",
+          "scope": "company",
+          "as_of": "2026-12-01",
+          "period": "quarterly",
+          "direction": "down",
+          "confidence": "high",
+          "quote": "Net profit: PLN 108.5 million (down 43% year-on-year)",
+          "source": { "name": "GamesIndustry.biz", "domain": "gamesindustry.biz", "url": "https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-revenue-growth-in-q3" }
+        },
+        {
+          "metric": "revenue",
+          "value": 40800000,
+          "unit": "currency",
+          "currency": "PLN",
+          "entity": "the-witcher",
+          "entity_type": "game",
+          "scope": "franchise",
+          "as_of": "2026-12-01",
+          "period": "quarterly",
+          "direction": "up",
+          "confidence": "high",
+          "quote": "The Witcher game revenue: PLN 40.8 million (up 44% year-on-year)",
+          "source": { "name": "GamesIndustry.biz", "domain": "gamesindustry.biz", "url": "https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-revenue-growth-in-q3" }
+        },
+        {
+          "metric": "revenue",
+          "value": 29400000,
+          "unit": "currency",
+          "currency": "PLN",
+          "entity": "cd-projekt-red",
+          "entity_type": "studio",
+          "scope": "company",
+          "as_of": "2026-12-01",
+          "period": "quarterly",
+          "direction": "up",
+          "confidence": "high",
+          "quote": "IP licensing revenue: PLN 29.4 million (up 178% year-on-year)",
+          "source": { "name": "GamesIndustry.biz", "domain": "gamesindustry.biz", "url": "https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-revenue-growth-in-q3" }
+        }
+      ],
+      "summary": "CD Projekt Red reported Q3 revenue of PLN 208.2 million and net profit of PLN 108.5 million, both down year-on-year, while The Witcher game revenue rose 44%."
+    }
+  ]
+}
