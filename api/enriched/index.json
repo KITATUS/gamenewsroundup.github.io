@@ -1,6 +1,12 @@
 {
-  "day_count": 644,
+  "day_count": 645,
   "days": [
+    {
+      "date": "2026-12-02",
+      "entities": 12,
+      "facts": 1,
+      "items": 5
+    },
     {
       "date": "2026-12-01",
       "entities": 10,
@@ -3866,8 +3872,8 @@
       "items": 7
     }
   ],
-  "entity_count": 4591,
-  "fact_count": 3045,
+  "entity_count": 4594,
+  "fact_count": 3046,
   "generated_from": "enriched/",
   "genre_totals": {
     "4x": 20,
@@ -3894,11 +3900,11 @@
     "management": 1,
     "metroidvania": 59,
     "mmo": 49,
-    "mmorpg": 83,
+    "mmorpg": 85,
     "moba": 30,
     "open-world": 461,
     "party": 96,
-    "platformer": 299,
+    "platformer": 300,
     "puzzle": 159,
     "racing": 182,
     "rhythm": 51,
@@ -3922,7 +3928,7 @@
     "twin-stick-shooter": 1,
     "visual-novel": 33
   },
-  "item_count": 4245,
+  "item_count": 4250,
   "metric_totals": {
     "acquisition_price": 37,
     "announce_date": 11,
@@ -3947,7 +3953,7 @@
     "price": 264,
     "price_change_pct": 21,
     "profit": 151,
-    "release_date": 707,
+    "release_date": 708,
     "revenue": 444,
     "review_score": 3,
     "severance": 2,

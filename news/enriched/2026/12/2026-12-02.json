@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-02",
+  "source_sha256": null,
+  "schema_version": 1,
+  "enricher": "claude-code/cli",
+  "items": [
+    {
+      "ref": "main_news/blizzard-establishes-a-team-dedicated-to-managing-older-titl",
+      "entities": {
+        "games": [
+          {
+            "id": "world-of-warcraft",
+            "name": "World of Warcraft",
+            "aliases": [],
+            "genres": ["mmorpg"],
+            "franchise": "warcraft",
+            "inferred": true
+          }
+        ],
+        "studios": [
+          {
+            "id": "blizzard-entertainment",
+            "name": "Blizzard Entertainment",
+            "aliases": ["Blizzard"],
+            "publisher": "activision-blizzard",
+            "inferred": true
+          }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": [
+          {
+            "id": "holly-longdale",
+            "name": "Holly Longdale",
+            "aliases": [],
+            "inferred": false
+          }
+        ]
+      },
+      "event_tags": [],
+      "facts": [],
+      "summary": "Blizzard has established a team dedicated to managing its older titles, within Holly Longdale's new Franchise Development & Strategic Ventures group."
+    },
+    {
+      "ref": "main_news/kirby-and-the-world-beyond-release-date-and-special-joy-con",
+      "entities": {
+        "games": [
+          {
+            "id": "kirby-and-the-world-beyond",
+            "name": "Kirby and the World Beyond",
+            "aliases": [],
+            "genres": ["platformer"],
+            "franchise": "kirby",
+            "inferred": true
+          }
+        ],
+        "studios": [],
+        "publishers": [
+          {
+            "id": "nintendo",
+            "name": "Nintendo",
+            "aliases": [],
+            "inferred": false
+          }
+        ],
+        "platforms": [
+          {
+            "id": "nintendo-switch",
+            "name": "Nintendo Switch",
+            "aliases": ["Joy-Con"],
+            "inferred": true
+          }
+        ],
+        "people": []
+      },
+      "event_tags": ["release-date", "hardware"],
+      "facts": [
+        {
+          "metric": "release_date",
+          "value": "2027-03-02",
+          "unit": "date",
+          "currency": null,
+          "entity": "kirby-and-the-world-beyond",
+          "entity_type": "game",
+          "scope": "game",
+          "as_of": "2026-12-02",
+          "period": "point_in_time",
+          "direction": null,
+          "confidence": "high",
+          "quote": "releases March 2nd 2027",
+          "source": {
+            "name": "VGC",
+            "domain": "videogameschronicle.com",
+            "url": "https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo/"
+          }
+        }
+      ],
+      "summary": "Nintendo confirmed that Kirby and the World Beyond releases on 2 March 2027, alongside special Joy-Con controllers."
+    },
+    {
+      "ref": "main_news/valve-cancels-february-2027-steam-next-fest-because-it-can-t",
+      "entities": {
+        "games": [],
+        "studios": [
+          {
+            "id": "valve",
+            "name": "Valve",
+            "aliases": [],
+            "publisher": null,
+            "inferred": false
+          }
+        ],
+        "publishers": [],
+        "platforms": [
+          {
+            "id": "steam",
+            "name": "Steam",
+            "aliases": ["Steam Next Fest"],
+            "inferred": false
+          }
+        ],
+        "people": []
+      },
+      "event_tags": ["showcase", "beta-demo"],
+      "facts": [],
+      "summary": "Valve has cancelled the February 2027 Steam Next Fest because it cannot handle the number of game and demo submissions."
+    },
+    {
+      "ref": "business/zenimax-media-renames-to-bethesda-softworks",
+      "entities": {
+        "games": [],
+        "studios": [],
+        "publishers": [
+          {
+            "id": "zenimax-media",
+            "name": "ZeniMax Media",
+            "aliases": [],
+            "inferred": false
+          },
+          {
+            "id": "bethesda-softworks",
+            "name": "Bethesda Softworks",
+            "aliases": [],
+            "inferred": false
+          }
+        ],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": [],
+      "facts": [],
+      "summary": "ZeniMax Media has renamed itself to Bethesda Softworks."
+    },
+    {
+      "ref": "business/fenris-creations-developer-of-eve-online-reduces-headcount-i",
+      "entities": {
+        "games": [
+          {
+            "id": "eve-online",
+            "name": "Eve Online",
+            "aliases": [],
+            "genres": ["mmorpg"],
+            "franchise": "eve",
+            "inferred": true
+          }
+        ],
+        "studios": [
+          {
+            "id": "fenris-creations",
+            "name": "Fenris Creations",
+            "aliases": ["Fenris"],
+            "publisher": null,
+            "inferred": false
+          }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["layoffs"],
+      "facts": [],
+      "summary": "Eve Online developer Fenris Creations has reduced headcount in Reykjavik and proposed similar plans for its London studio."
+    }
+  ]
+}
