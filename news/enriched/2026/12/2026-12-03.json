@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-03",
+  "source_sha256": null,
+  "schema_version": 1,
+  "enricher": "claude-code/cli",
+  "items": [
+    {
+      "ref": "main_news/secret-mode-announced-as-publisher-for-undead-lab-s-state-of",
+      "entities": {
+        "games": [
+          { "id": "state-of-decay-3", "name": "State of Decay 3", "aliases": [], "genres": ["survival", "open-world"], "franchise": "state-of-decay", "inferred": true }
+        ],
+        "studios": [
+          { "id": "undead-labs", "name": "Undead Labs", "aliases": ["Undead Lab"], "publisher": null, "inferred": false }
+        ],
+        "publishers": [
+          { "id": "secret-mode", "name": "Secret Mode", "aliases": [], "inferred": false }
+        ],
+        "platforms": [
+          { "id": "steam", "name": "Steam", "aliases": [], "inferred": false },
+          { "id": "xbox", "name": "Xbox", "aliases": ["Xbox PC Game Preview"], "inferred": false }
+        ],
+        "people": []
+      },
+      "event_tags": ["announcement", "partnership", "release-date", "early-access"],
+      "facts": [
+        {
+          "metric": "release_date",
+          "value": "2027-03-02",
+          "unit": "date",
+          "currency": null,
+          "entity": "state-of-decay-3",
+          "entity_type": "game",
+          "scope": "game",
+          "as_of": "2026-12-03",
+          "period": "point_in_time",
+          "direction": null,
+          "confidence": "high",
+          "quote": "set for Early Access launch on Steam and Xbox PC Game Preview on March 2, 2027",
+          "source": {
+            "name": "Game Developer",
+            "domain": "gamedeveloper.com",
+            "url": "https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode"
+          }
+        }
+      ],
+      "summary": "Secret Mode has been announced as the publisher of Undead Labs' State of Decay 3, which launches in Early Access on Steam and Xbox PC Game Preview on 2 March 2027."
+    },
+    {
+      "ref": "main_news/the-sims-4-gets-a-free-update-adding-clothes-and-items-for-d",
+      "entities": {
+        "games": [
+          { "id": "the-sims-4", "name": "The Sims 4", "aliases": [], "genres": ["life-sim", "simulation"], "franchise": "the-sims", "inferred": true }
+        ],
+        "studios": [
+          { "id": "maxis", "name": "Maxis", "aliases": [], "publisher": "electronic-arts", "inferred": true }
+        ],
+        "publishers": [
+          { "id": "electronic-arts", "name": "Electronic Arts", "aliases": [], "inferred": true }
+        ],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["update-patch"],
+      "facts": [],
+      "summary": "The Sims 4 has received a free update adding clothes and items for disabled and neurodiverse characters."
+    },
+    {
+      "ref": "main_news/rockstar-co-founder-and-former-gta-lead-writer-dan-houser-an",
+      "entities": {
+        "games": [
+          { "id": "grand-theft-auto", "name": "Grand Theft Auto", "aliases": ["GTA"], "genres": ["action-adventure", "open-world"], "franchise": "grand-theft-auto", "inferred": true }
+        ],
+        "studios": [
+          { "id": "rockstar-games", "name": "Rockstar Games", "aliases": ["Rockstar"], "publisher": "take-two-interactive", "inferred": true },
+          { "id": "absurd-ventures", "name": "Absurd Ventures", "aliases": [], "publisher": null, "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": [
+          { "id": "dan-houser", "name": "Dan Houser", "aliases": [], "inferred": false }
+        ]
+      },
+      "event_tags": ["announcement"],
+      "facts": [],
+      "summary": "Rockstar co-founder and former GTA lead writer Dan Houser has announced another new triple-A open-world game before his first one has been released."
+    },
+    {
+      "ref": "main_news/xbox-announces-raft-of-dev-features-including-faster-approva",
+      "entities": {
+        "games": [],
+        "studios": [],
+        "publishers": [
+          { "id": "microsoft", "name": "Microsoft", "aliases": [], "inferred": true }
+        ],
+        "platforms": [
+          { "id": "xbox", "name": "Xbox", "aliases": [], "inferred": false }
+        ],
+        "people": []
+      },
+      "event_tags": ["announcement"],
+      "facts": [],
+      "summary": "Xbox has announced a set of developer features including faster approvals, AI-ready workflows and easier distribution to playtesters and reviewers."
+    },
+    {
+      "ref": "free_games_subscription/the-next-batch-of-xbox-game-pass-titles-announced",
+      "entities": {
+        "games": [
+          { "id": "the-outlast-trials", "name": "The Outlast Trials", "aliases": [], "genres": ["survival-horror", "horror"], "franchise": "outlast", "inferred": true },
+          { "id": "hela-of-mice-magic", "name": "Hela: of Mice & Magic", "aliases": [], "genres": ["adventure"], "franchise": null, "inferred": true },
+          { "id": "crashout-crew", "name": "Crashout Crew", "aliases": [], "genres": ["party"], "franchise": null, "inferred": true },
+          { "id": "inkonbini-one-store-many-stories", "name": "inKonbini: One Store. Many Stories", "aliases": [], "genres": ["simulation"], "franchise": null, "inferred": true },
+          { "id": "the-outer-worlds-2", "name": "The Outer Worlds 2", "aliases": [], "genres": ["rpg", "action-rpg"], "franchise": "the-outer-worlds", "inferred": true },
+          { "id": "freestyle-football-2", "name": "FreeStyle Football 2", "aliases": [], "genres": ["sports"], "franchise": "freestyle-football", "inferred": true },
+          { "id": "a-game-about-digging-a-hole-together", "name": "A Game About Digging A Hole Together", "aliases": [], "genres": ["simulation"], "franchise": "a-game-about-digging-a-hole", "inferred": true },
+          { "id": "the-grinch-2-saving-christmas", "name": "The Grinch 2: Saving Christmas", "aliases": [], "genres": ["platformer"], "franchise": "the-grinch", "inferred": true },
+          { "id": "the-precinct", "name": "The Precinct", "aliases": [], "genres": ["action-adventure", "sandbox"], "franchise": null, "inferred": true },
+          { "id": "there-are-no-ghosts-at-the-grand", "name": "There Are No Ghosts at the Grand", "aliases": [], "genres": ["adventure"], "franchise": null, "inferred": true },
+          { "id": "schedule-i", "name": "Schedule I", "aliases": [], "genres": ["simulation"], "franchise": null, "inferred": true },
+          { "id": "doki-doki-literature-club-plus", "name": "Doki Doki Literature Club Plus!", "aliases": [], "genres": ["visual-novel", "horror"], "franchise": "doki-doki-literature-club", "inferred": true },
+          { "id": "luna-abyss", "name": "Luna Abyss", "aliases": [], "genres": ["fps"], "franchise": null, "inferred": true },
+          { "id": "echo-generation-2", "name": "Echo Generation 2", "aliases": [], "genres": ["rpg", "card"], "franchise": "echo-generation", "inferred": true },
+          { "id": "a-game-about-digging-a-hole", "name": "A Game About Digging A Hole", "aliases": [], "genres": ["simulation"], "franchise": "a-game-about-digging-a-hole", "inferred": true },
+          { "id": "clone-drone-in-the-danger-zone", "name": "Clone Drone in the Danger Zone", "aliases": [], "genres": [], "franchise": null, "inferred": true },
+          { "id": "for-the-king-ii", "name": "For The King II", "aliases": [], "genres": ["rpg", "roguelike", "turn-based-strategy"], "franchise": "for-the-king", "inferred": true },
+          { "id": "lost-records-bloom-rage", "name": "Lost Records: Bloom & Rage", "aliases": [], "genres": ["adventure"], "franchise": null, "inferred": true },
+          { "id": "monster-sanctuary", "name": "Monster Sanctuary", "aliases": [], "genres": ["metroidvania", "rpg"], "franchise": null, "inferred": true },
+          { "id": "symphonia", "name": "Symphonia", "aliases": [], "genres": ["platformer"], "franchise": null, "inferred": true },
+          { "id": "brews-bastards", "name": "Brews & Bastards", "aliases": [], "genres": ["shooter"], "franchise": null, "inferred": true },
+          { "id": "final-fantasy", "name": "Final Fantasy", "aliases": [], "genres": ["jrpg"], "franchise": "final-fantasy", "inferred": true },
+          { "id": "house-flipper", "name": "House Flipper", "aliases": [], "genres": ["simulation"], "franchise": "house-flipper", "inferred": true },
+          { "id": "legend-of-mana", "name": "Legend of Mana", "aliases": [], "genres": ["action-rpg", "jrpg"], "franchise": "mana", "inferred": true },
+          { "id": "nickelodeon-all-star-brawl-2", "name": "Nickelodeon All-Star Brawl 2", "aliases": [], "genres": ["fighting"], "franchise": "nickelodeon-all-star-brawl", "inferred": true },
+          { "id": "trials-of-mana", "name": "Trials of Mana", "aliases": [], "genres": ["action-rpg", "jrpg"], "franchise": "mana", "inferred": true },
+          { "id": "visions-of-mana", "name": "Visions of Mana", "aliases": [], "genres": ["action-rpg", "jrpg"], "franchise": "mana", "inferred": true }
+        ],
+        "studios": [],
+        "publishers": [
+          { "id": "microsoft", "name": "Microsoft", "aliases": [], "inferred": true }
+        ],
+        "platforms": [
+          { "id": "xbox-game-pass", "name": "Xbox Game Pass", "aliases": [], "inferred": false },
+          { "id": "xbox", "name": "Xbox", "aliases": [], "inferred": true }
+        ],
+        "people": []
+      },
+      "event_tags": ["subscription", "announcement"],
+      "facts": [],
+      "summary": "The next batch of Xbox Game Pass titles has been announced, listing the games arriving and leaving the service."
+    }
+  ]
+}

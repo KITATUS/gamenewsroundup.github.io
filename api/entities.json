@@ -384,13 +384,27 @@
     "aliases": [],
     "fact_count": 1,
     "first_seen": "2025-12-03",
-    "franchise": null,
+    "franchise": "a-game-about-digging-a-hole",
     "genres": [
-      "puzzle"
+      "puzzle",
+      "simulation"
     ],
-    "last_seen": "2025-12-03",
-    "mentions": 1,
+    "last_seen": "2026-12-03",
+    "mentions": 2,
     "name": "A Game About Digging A Hole",
+    "type": "game"
+  },
+  "a-game-about-digging-a-hole-together": {
+    "aliases": [],
+    "fact_count": 0,
+    "first_seen": "2026-12-03",
+    "franchise": "a-game-about-digging-a-hole",
+    "genres": [
+      "simulation"
+    ],
+    "last_seen": "2026-12-03",
+    "mentions": 1,
+    "name": "A Game About Digging A Hole Together",
     "type": "game"
   },
   "a-good-snowman-is-hard-to-build": {
@@ -570,8 +584,8 @@
     "aliases": [],
     "fact_count": 0,
     "first_seen": "2024-09-16",
-    "last_seen": "2024-12-05",
-    "mentions": 2,
+    "last_seen": "2026-12-03",
+    "mentions": 3,
     "name": "Absurd Ventures",
     "type": "studio"
   },
@@ -5665,9 +5679,11 @@
     "fact_count": 0,
     "first_seen": "2026-01-07",
     "franchise": null,
-    "genres": [],
-    "last_seen": "2026-01-07",
-    "mentions": 1,
+    "genres": [
+      "shooter"
+    ],
+    "last_seen": "2026-12-03",
+    "mentions": 2,
     "name": "Brews & Bastards",
     "type": "game"
   },
@@ -7551,6 +7567,17 @@
     "name": "Clockwork Revolution",
     "type": "game"
   },
+  "clone-drone-in-the-danger-zone": {
+    "aliases": [],
+    "fact_count": 0,
+    "first_seen": "2026-12-03",
+    "franchise": null,
+    "genres": [],
+    "last_seen": "2026-12-03",
+    "mentions": 1,
+    "name": "Clone Drone in the Danger Zone",
+    "type": "game"
+  },
   "cloud": {
     "aliases": [],
     "fact_count": 0,
@@ -8455,6 +8482,19 @@
     "name": "Crash Team Racing Nitro-Fueled",
     "type": "game"
   },
+  "crashout-crew": {
+    "aliases": [],
+    "fact_count": 0,
+    "first_seen": "2026-12-03",
+    "franchise": null,
+    "genres": [
+      "party"
+    ],
+    "last_seen": "2026-12-03",
+    "mentions": 1,
+    "name": "Crashout Crew",
+    "type": "game"
+  },
   "crazy-taxi": {
     "aliases": [],
     "fact_count": 0,
@@ -9259,8 +9299,8 @@
     ],
     "fact_count": 0,
     "first_seen": "2024-09-16",
-    "last_seen": "2024-12-05",
-    "mentions": 2,
+    "last_seen": "2026-12-03",
+    "mentions": 3,
     "name": "Dan Houser",
     "type": "person"
   },
@@ -11322,8 +11362,8 @@
       "horror",
       "visual-novel"
     ],
-    "last_seen": "2024-10-02",
-    "mentions": 2,
+    "last_seen": "2026-12-03",
+    "mentions": 3,
     "name": "Doki Doki Literature Club Plus!",
     "type": "game"
   },
@@ -12970,6 +13010,20 @@
     "name": "Ecco the Dolphin Complete",
     "type": "game"
   },
+  "echo-generation-2": {
+    "aliases": [],
+    "fact_count": 0,
+    "first_seen": "2026-12-03",
+    "franchise": "echo-generation",
+    "genres": [
+      "card",
+      "rpg"
+    ],
+    "last_seen": "2026-12-03",
+    "mentions": 1,
+    "name": "Echo Generation 2",
+    "type": "game"
+  },
   "echoes-of-sekigahara": {
     "aliases": [],
     "fact_count": 2,
@@ -13226,8 +13280,8 @@
     ],
     "fact_count": 18,
     "first_seen": "2024-05-02",
-    "last_seen": "2026-11-06",
-    "mentions": 76,
+    "last_seen": "2026-12-03",
+    "mentions": 77,
     "name": "Electronic Arts",
     "type": "publisher"
   },
@@ -15035,8 +15089,8 @@
       "jrpg",
       "rpg"
     ],
-    "last_seen": "2026-01-07",
-    "mentions": 4,
+    "last_seen": "2026-12-03",
+    "mentions": 5,
     "name": "Final Fantasy",
     "type": "game"
   },
@@ -16169,11 +16223,12 @@
     "first_seen": "2026-07-02",
     "franchise": "for-the-king",
     "genres": [
+      "roguelike",
       "rpg",
       "turn-based-strategy"
     ],
-    "last_seen": "2026-07-02",
-    "mentions": 1,
+    "last_seen": "2026-12-03",
+    "mentions": 2,
     "name": "For The King II",
     "type": "game"
   },
@@ -16544,6 +16599,19 @@
     "last_seen": "2026-04-24",
     "mentions": 1,
     "name": "Freelancer",
+    "type": "game"
+  },
+  "freestyle-football-2": {
+    "aliases": [],
+    "fact_count": 0,
+    "first_seen": "2026-12-03",
+    "franchise": "freestyle-football",
+    "genres": [
+      "sports"
+    ],
+    "last_seen": "2026-12-03",
+    "mentions": 1,
+    "name": "FreeStyle Football 2",
     "type": "game"
   },
   "freshly-frosted": {
@@ -18503,7 +18571,9 @@
     "type": "game"
   },
   "grand-theft-auto": {
-    "aliases": [],
+    "aliases": [
+      "GTA"
+    ],
     "fact_count": 0,
     "first_seen": "2024-07-19",
     "franchise": "grand-theft-auto",
@@ -18511,8 +18581,8 @@
       "action-adventure",
       "open-world"
     ],
-    "last_seen": "2026-02-04",
-    "mentions": 3,
+    "last_seen": "2026-12-03",
+    "mentions": 4,
     "name": "Grand Theft Auto",
     "type": "game"
   },
@@ -19872,6 +19942,19 @@
     "name": "Heihachi Mishima",
     "type": "person"
   },
+  "hela-of-mice-magic": {
+    "aliases": [],
+    "fact_count": 0,
+    "first_seen": "2026-12-03",
+    "franchise": null,
+    "genres": [
+      "adventure"
+    ],
+    "last_seen": "2026-12-03",
+    "mentions": 1,
+    "name": "Hela: of Mice & Magic",
+    "type": "game"
+  },
   "helen-chiang": {
     "aliases": [],
     "fact_count": 0,
@@ -20861,6 +20944,19 @@
     "name": "Hothead Games",
     "type": "studio"
   },
+  "house-flipper": {
+    "aliases": [],
+    "fact_count": 0,
+    "first_seen": "2026-12-03",
+    "franchise": "house-flipper",
+    "genres": [
+      "simulation"
+    ],
+    "last_seen": "2026-12-03",
+    "mentions": 1,
+    "name": "House Flipper",
+    "type": "game"
+  },
   "house-house": {
     "aliases": [],
     "fact_count": 0,
@@ -21693,6 +21789,19 @@
     "mentions": 1,
     "name": "iNK Stories",
     "type": "studio"
+  },
+  "inkonbini-one-store-many-stories": {
+    "aliases": [],
+    "fact_count": 0,
+    "first_seen": "2026-12-03",
+    "franchise": null,
+    "genres": [
+      "simulation"
+    ],
+    "last_seen": "2026-12-03",
+    "mentions": 1,
+    "name": "inKonbini: One Store. Many Stories",
+    "type": "game"
   },
   "inkulinati": {
     "aliases": [],
@@ -25015,10 +25124,11 @@
     "first_seen": "2024-09-27",
     "franchise": "mana",
     "genres": [
-      "action-rpg"
+      "action-rpg",
+      "jrpg"
     ],
-    "last_seen": "2025-07-02",
-    "mentions": 2,
+    "last_seen": "2026-12-03",
+    "mentions": 3,
     "name": "Legend of Mana",
     "type": "game"
   },
@@ -26330,8 +26440,8 @@
     "genres": [
       "adventure"
     ],
-    "last_seen": "2025-12-03",
-    "mentions": 4,
+    "last_seen": "2026-12-03",
+    "mentions": 5,
     "name": "Lost Records: Bloom & Rage",
     "type": "game"
   },
@@ -26543,8 +26653,8 @@
     "genres": [
       "fps"
     ],
-    "last_seen": "2026-06-17",
-    "mentions": 1,
+    "last_seen": "2026-12-03",
+    "mentions": 2,
     "name": "Luna Abyss",
     "type": "game"
   },
@@ -27906,8 +28016,8 @@
     "aliases": [],
     "fact_count": 0,
     "first_seen": "2024-09-18",
-    "last_seen": "2026-10-22",
-    "mentions": 3,
+    "last_seen": "2026-12-03",
+    "mentions": 4,
     "name": "Maxis",
     "type": "studio"
   },
@@ -28957,8 +29067,8 @@
     ],
     "fact_count": 18,
     "first_seen": "2024-05-09",
-    "last_seen": "2026-11-16",
-    "mentions": 140,
+    "last_seen": "2026-12-03",
+    "mentions": 142,
     "name": "Microsoft",
     "type": "publisher"
   },
@@ -29810,6 +29920,20 @@
     "last_seen": "2026-10-15",
     "mentions": 1,
     "name": "Monster Rancher Advance",
+    "type": "game"
+  },
+  "monster-sanctuary": {
+    "aliases": [],
+    "fact_count": 0,
+    "first_seen": "2026-12-03",
+    "franchise": null,
+    "genres": [
+      "metroidvania",
+      "rpg"
+    ],
+    "last_seen": "2026-12-03",
+    "mentions": 1,
+    "name": "Monster Sanctuary",
     "type": "game"
   },
   "monster-train": {
@@ -31502,12 +31626,12 @@
     "aliases": [],
     "fact_count": 1,
     "first_seen": "2024-07-03",
-    "franchise": null,
+    "franchise": "nickelodeon-all-star-brawl",
     "genres": [
       "fighting"
     ],
-    "last_seen": "2026-05-27",
-    "mentions": 2,
+    "last_seen": "2026-12-03",
+    "mentions": 3,
     "name": "Nickelodeon All-Star Brawl 2",
     "type": "game"
   },
@@ -39093,8 +39217,8 @@
     ],
     "fact_count": 0,
     "first_seen": "2024-05-14",
-    "last_seen": "2026-12-01",
-    "mentions": 43,
+    "last_seen": "2026-12-03",
+    "mentions": 44,
     "name": "Rockstar Games",
     "type": "studio"
   },
@@ -40290,6 +40414,19 @@
     "name": "Scavengers",
     "type": "game"
   },
+  "schedule-i": {
+    "aliases": [],
+    "fact_count": 0,
+    "first_seen": "2026-12-03",
+    "franchise": null,
+    "genres": [
+      "simulation"
+    ],
+    "last_seen": "2026-12-03",
+    "mentions": 1,
+    "name": "Schedule I",
+    "type": "game"
+  },
   "schlep": {
     "aliases": [],
     "fact_count": 0,
@@ -40503,8 +40640,8 @@
     "aliases": [],
     "fact_count": 0,
     "first_seen": "2025-03-04",
-    "last_seen": "2026-08-06",
-    "mentions": 2,
+    "last_seen": "2026-12-03",
+    "mentions": 3,
     "name": "Secret Mode",
     "type": "publisher"
   },
@@ -44128,6 +44265,20 @@
     "name": "State of Decay 2",
     "type": "game"
   },
+  "state-of-decay-3": {
+    "aliases": [],
+    "fact_count": 1,
+    "first_seen": "2026-12-03",
+    "franchise": "state-of-decay",
+    "genres": [
+      "open-world",
+      "survival"
+    ],
+    "last_seen": "2026-12-03",
+    "mentions": 1,
+    "name": "State of Decay 3",
+    "type": "game"
+  },
   "steal-a-brainrot": {
     "aliases": [],
     "fact_count": 0,
@@ -44181,8 +44332,8 @@
     ],
     "fact_count": 4,
     "first_seen": "2024-04-25",
-    "last_seen": "2026-12-02",
-    "mentions": 163,
+    "last_seen": "2026-12-03",
+    "mentions": 164,
     "name": "Steam",
     "type": "platform"
   },
@@ -45822,6 +45973,19 @@
     "mentions": 1,
     "name": "Sydney Sweeney",
     "type": "person"
+  },
+  "symphonia": {
+    "aliases": [],
+    "fact_count": 0,
+    "first_seen": "2026-12-03",
+    "franchise": null,
+    "genres": [
+      "platformer"
+    ],
+    "last_seen": "2026-12-03",
+    "mentions": 1,
+    "name": "Symphonia",
+    "type": "game"
   },
   "synapse": {
     "aliases": [],
@@ -47847,6 +48011,19 @@
     "name": "The Great Khali",
     "type": "person"
   },
+  "the-grinch-2-saving-christmas": {
+    "aliases": [],
+    "fact_count": 0,
+    "first_seen": "2026-12-03",
+    "franchise": "the-grinch",
+    "genres": [
+      "platformer"
+    ],
+    "last_seen": "2026-12-03",
+    "mentions": 1,
+    "name": "The Grinch 2: Saving Christmas",
+    "type": "game"
+  },
   "the-grinch-christmas-adventures": {
     "aliases": [],
     "fact_count": 1,
@@ -48468,10 +48645,11 @@
     "franchise": "the-outer-worlds",
     "genres": [
       "action-rpg",
-      "fps"
+      "fps",
+      "rpg"
     ],
-    "last_seen": "2025-10-23",
-    "mentions": 5,
+    "last_seen": "2026-12-03",
+    "mentions": 6,
     "name": "The Outer Worlds 2",
     "type": "game"
   },
@@ -48497,10 +48675,11 @@
     "first_seen": "2025-03-12",
     "franchise": "outlast",
     "genres": [
+      "horror",
       "survival-horror"
     ],
-    "last_seen": "2025-11-27",
-    "mentions": 2,
+    "last_seen": "2026-12-03",
+    "mentions": 3,
     "name": "The Outlast Trials",
     "type": "game"
   },
@@ -48587,6 +48766,20 @@
     "mentions": 1,
     "name": "The Powell Group",
     "type": "publisher"
+  },
+  "the-precinct": {
+    "aliases": [],
+    "fact_count": 0,
+    "first_seen": "2026-12-03",
+    "franchise": null,
+    "genres": [
+      "action-adventure",
+      "sandbox"
+    ],
+    "last_seen": "2026-12-03",
+    "mentions": 1,
+    "name": "The Precinct",
+    "type": "game"
   },
   "the-rewinder": {
     "aliases": [],
@@ -48793,9 +48986,9 @@
       "life-sim",
       "simulation"
     ],
-    "last_seen": "2025-04-25",
-    "mentions": 6,
-    "name": "The Sims 4 Island Living Expansion Pack",
+    "last_seen": "2026-12-03",
+    "mentions": 7,
+    "name": "The Sims 4",
     "type": "game"
   },
   "the-sims-4-city-living": {
@@ -49231,6 +49424,19 @@
     "last_seen": "2026-11-06",
     "mentions": 1,
     "name": "Theme Hospital",
+    "type": "game"
+  },
+  "there-are-no-ghosts-at-the-grand": {
+    "aliases": [],
+    "fact_count": 0,
+    "first_seen": "2026-12-03",
+    "franchise": null,
+    "genres": [
+      "adventure"
+    ],
+    "last_seen": "2026-12-03",
+    "mentions": 1,
+    "name": "There Are No Ghosts at the Grand",
     "type": "game"
   },
   "thick-as-thieves": {
@@ -50703,10 +50909,11 @@
     "first_seen": "2024-09-27",
     "franchise": "mana",
     "genres": [
-      "action-rpg"
+      "action-rpg",
+      "jrpg"
     ],
-    "last_seen": "2025-07-02",
-    "mentions": 2,
+    "last_seen": "2026-12-03",
+    "mentions": 3,
     "name": "Trials of Mana",
     "type": "game"
   },
@@ -51638,11 +51845,13 @@
     "type": "game"
   },
   "undead-labs": {
-    "aliases": [],
+    "aliases": [
+      "Undead Lab"
+    ],
     "fact_count": 0,
     "first_seen": "2025-07-03",
-    "last_seen": "2026-07-07",
-    "mentions": 2,
+    "last_seen": "2026-12-03",
+    "mentions": 3,
     "name": "Undead Labs",
     "type": "studio"
   },
@@ -52555,10 +52764,11 @@
     "first_seen": "2025-09-17",
     "franchise": "mana",
     "genres": [
-      "action-rpg"
+      "action-rpg",
+      "jrpg"
     ],
-    "last_seen": "2025-09-17",
-    "mentions": 1,
+    "last_seen": "2026-12-03",
+    "mentions": 2,
     "name": "Visions of Mana",
     "type": "game"
   },
@@ -54573,6 +54783,7 @@
       "Xbox Game Preview",
       "Xbox Mode",
       "Xbox One",
+      "Xbox PC Game Preview",
       "Xbox Partner Preview",
       "Xbox Retro Classics",
       "Xbox TV",
@@ -54580,8 +54791,8 @@
     ],
     "fact_count": 8,
     "first_seen": "2024-05-01",
-    "last_seen": "2026-11-16",
-    "mentions": 197,
+    "last_seen": "2026-12-03",
+    "mentions": 200,
     "name": "Xbox",
     "type": "platform"
   },
@@ -54623,8 +54834,8 @@
     ],
     "fact_count": 14,
     "first_seen": "2024-05-01",
-    "last_seen": "2026-10-29",
-    "mentions": 86,
+    "last_seen": "2026-12-03",
+    "mentions": 87,
     "name": "Xbox Game Pass",
     "type": "platform"
   },
