@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-04",
+  "source_sha256": null,
+  "schema_version": 1,
+  "enricher": "claude-code/cli",
+  "items": [
+    {
+      "ref": "main_news/activision-reveals-new-studio-to-lead-next-halo-game-methodi",
+      "entities": {
+        "games": [
+          { "id": "halo", "name": "Halo", "aliases": [], "genres": ["fps"], "franchise": "halo", "inferred": true },
+          { "id": "titanfall", "name": "Titanfall", "aliases": [], "genres": ["fps"], "franchise": "titanfall", "inferred": true },
+          { "id": "gears-of-war", "name": "Gears of War", "aliases": [], "genres": ["tps"], "franchise": "gears-of-war", "inferred": true },
+          { "id": "fortnite", "name": "Fortnite", "aliases": [], "genres": ["battle-royale", "tps"], "franchise": "fortnite", "inferred": true },
+          { "id": "destiny", "name": "Destiny", "aliases": [], "genres": ["fps", "mmo"], "franchise": "destiny", "inferred": true },
+          { "id": "call-of-duty", "name": "Call of Duty", "aliases": [], "genres": ["fps"], "franchise": "call-of-duty", "inferred": true },
+          { "id": "apex-legends", "name": "Apex Legends", "aliases": [], "genres": ["battle-royale", "hero-shooter", "fps"], "franchise": "apex-legends", "inferred": true }
+        ],
+        "studios": [
+          { "id": "methodical-games", "name": "Methodical Games", "aliases": [], "publisher": "activision", "inferred": false }
+        ],
+        "publishers": [
+          { "id": "activision", "name": "Activision", "aliases": [], "inferred": false }
+        ],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["announcement", "studio-opening"],
+      "facts": [],
+      "summary": "Activision has revealed Methodical Games, a new Raleigh, North Carolina-based studio that will lead development of the next Halo game."
+    },
+    {
+      "ref": "main_news/ea-officially-reveals-marvel-s-iron-man-and-promises-the-gam",
+      "entities": {
+        "games": [
+          { "id": "marvels-iron-man", "name": "Marvel's Iron Man", "aliases": ["Iron Man", "EA’s Iron Man", "Marvel’s Iron Man"], "genres": ["action-adventure"], "franchise": "iron-man", "inferred": true },
+          { "id": "star-wars-battlefront-2", "name": "Star Wars Battlefront 2", "aliases": [], "genres": ["shooter"], "franchise": "star-wars-battlefront", "inferred": true },
+          { "id": "dead-space", "name": "Dead Space", "aliases": ["Dead Space remake"], "genres": ["survival-horror", "tps"], "franchise": "dead-space", "inferred": true },
+          { "id": "marvels-guardians-of-the-galaxy", "name": "Marvel's Guardians of the Galaxy", "aliases": ["Marvel’s Guardians of the Galaxy"], "genres": ["action-adventure"], "franchise": "guardians-of-the-galaxy", "inferred": true }
+        ],
+        "studios": [
+          { "id": "motive", "name": "Motive", "aliases": ["Motive Studio"], "publisher": "electronic-arts", "inferred": true },
+          { "id": "eidos-montreal", "name": "Eidos Montreal", "aliases": [], "publisher": null, "inferred": false }
+        ],
+        "publishers": [
+          { "id": "electronic-arts", "name": "Electronic Arts", "aliases": ["EA"], "inferred": false },
+          { "id": "marvel", "name": "Marvel", "aliases": [], "inferred": false }
+        ],
+        "platforms": [
+          { "id": "playstation-5", "name": "PlayStation 5", "aliases": ["PS5"], "inferred": false },
+          { "id": "xbox-series-x-s", "name": "Xbox Series X/S", "aliases": ["Xbox Series S/X"], "inferred": false },
+          { "id": "pc", "name": "PC", "aliases": [], "inferred": false }
+        ],
+        "people": [
+          { "id": "olivier-proulx", "name": "Olivier Proulx", "aliases": [], "inferred": false }
+        ]
+      },
+      "event_tags": ["reveal", "announcement", "release-date"],
+      "facts": [
+        {
+          "metric": "release_date",
+          "value": "2027",
+          "unit": "date",
+          "currency": null,
+          "entity": "marvels-iron-man",
+          "entity_type": "game",
+          "scope": "game",
+          "as_of": "2026-12-04",
+          "period": "point_in_time",
+          "direction": null,
+          "confidence": "medium",
+          "quote": "The game will release for PS5, Xbox Series S/X, and PC in 2027",
+          "source": {
+            "name": "VGC",
+            "domain": "videogameschronicle.com",
+            "url": "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/"
+          }
+        }
+      ],
+      "summary": "EA has officially revealed Marvel's Iron Man, developed by Motive and due for PS5, Xbox Series X/S and PC in 2027."
+    },
+    {
+      "ref": "main_news/disney-dreamlight-valley-will-soon-let-players-turn-their-ho",
+      "entities": {
+        "games": [
+          { "id": "disney-dreamlight-valley", "name": "Disney Dreamlight Valley", "aliases": [], "genres": ["life-sim", "adventure"], "franchise": "disney", "inferred": true }
+        ],
+        "studios": [
+          { "id": "gameloft", "name": "Gameloft", "aliases": [], "publisher": null, "inferred": true }
+        ],
+        "publishers": [
+          { "id": "disney", "name": "Disney", "aliases": [], "inferred": false }
+        ],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["dlc-expansion", "update-patch", "announcement"],
+      "facts": [],
+      "summary": "Disney Dreamlight Valley will soon get paid DLC letting players turn their house into the one from Home Alone, alongside a free update adding Lilo."
+    }
+  ]
+}

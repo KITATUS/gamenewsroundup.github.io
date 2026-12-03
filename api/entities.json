@@ -754,8 +754,8 @@
     "aliases": [],
     "fact_count": 0,
     "first_seen": "2024-05-24",
-    "last_seen": "2026-11-02",
-    "mentions": 32,
+    "last_seen": "2026-12-04",
+    "mentions": 33,
     "name": "Activision",
     "type": "publisher"
   },
@@ -2154,8 +2154,8 @@
       "fps",
       "hero-shooter"
     ],
-    "last_seen": "2026-07-08",
-    "mentions": 6,
+    "last_seen": "2026-12-04",
+    "mentions": 7,
     "name": "Apex Legends",
     "type": "game"
   },
@@ -6087,8 +6087,8 @@
       "fps",
       "shooter"
     ],
-    "last_seen": "2026-10-28",
-    "mentions": 17,
+    "last_seen": "2026-12-04",
+    "mentions": 18,
     "name": "Call of Duty",
     "type": "game"
   },
@@ -10023,16 +10023,19 @@
     "type": "game"
   },
   "dead-space": {
-    "aliases": [],
+    "aliases": [
+      "Dead Space remake"
+    ],
     "fact_count": 0,
     "first_seen": "2024-09-25",
     "franchise": "dead-space",
     "genres": [
       "action-adventure",
-      "survival-horror"
+      "survival-horror",
+      "tps"
     ],
-    "last_seen": "2026-07-16",
-    "mentions": 3,
+    "last_seen": "2026-12-04",
+    "mentions": 4,
     "name": "Dead Space",
     "type": "game"
   },
@@ -10476,8 +10479,8 @@
       "mmo",
       "shooter"
     ],
-    "last_seen": "2026-06-26",
-    "mentions": 3,
+    "last_seen": "2026-12-04",
+    "mentions": 4,
     "name": "Destiny",
     "type": "game"
   },
@@ -11062,8 +11065,8 @@
     ],
     "fact_count": 0,
     "first_seen": "2024-07-09",
-    "last_seen": "2026-11-13",
-    "mentions": 9,
+    "last_seen": "2026-12-04",
+    "mentions": 10,
     "name": "Disney",
     "type": "publisher"
   },
@@ -11071,13 +11074,13 @@
     "aliases": [],
     "fact_count": 1,
     "first_seen": "2025-09-17",
-    "franchise": null,
+    "franchise": "disney",
     "genres": [
       "adventure",
       "life-sim"
     ],
-    "last_seen": "2025-09-17",
-    "mentions": 1,
+    "last_seen": "2026-12-04",
+    "mentions": 2,
     "name": "Disney Dreamlight Valley",
     "type": "game"
   },
@@ -13126,9 +13129,9 @@
     "aliases": [],
     "fact_count": 2,
     "first_seen": "2024-06-10",
-    "last_seen": "2026-06-08",
-    "mentions": 5,
-    "name": "Eidos-Montréal",
+    "last_seen": "2026-12-04",
+    "mentions": 6,
+    "name": "Eidos Montreal",
     "type": "studio"
   },
   "eiyuden-chronicle-rising": {
@@ -13280,8 +13283,8 @@
     ],
     "fact_count": 18,
     "first_seen": "2024-05-02",
-    "last_seen": "2026-12-03",
-    "mentions": 77,
+    "last_seen": "2026-12-04",
+    "mentions": 78,
     "name": "Electronic Arts",
     "type": "publisher"
   },
@@ -16355,8 +16358,8 @@
       "tower-defense",
       "tps"
     ],
-    "last_seen": "2026-11-06",
-    "mentions": 102,
+    "last_seen": "2026-12-04",
+    "mentions": 103,
     "name": "Fortnite",
     "type": "game"
   },
@@ -17085,8 +17088,8 @@
     "aliases": [],
     "fact_count": 0,
     "first_seen": "2024-05-30",
-    "last_seen": "2024-10-25",
-    "mentions": 3,
+    "last_seen": "2026-12-04",
+    "mentions": 4,
     "name": "Gameloft",
     "type": "publisher"
   },
@@ -17362,8 +17365,8 @@
       "shooter",
       "tps"
     ],
-    "last_seen": "2025-04-29",
-    "mentions": 1,
+    "last_seen": "2026-12-04",
+    "mentions": 2,
     "name": "Gears of War",
     "type": "game"
   },
@@ -19546,8 +19549,8 @@
       "fps",
       "shooter"
     ],
-    "last_seen": "2026-09-23",
-    "mentions": 6,
+    "last_seen": "2026-12-04",
+    "mentions": 7,
     "name": "Halo",
     "type": "game"
   },
@@ -27424,8 +27427,8 @@
     "aliases": [],
     "fact_count": 0,
     "first_seen": "2025-06-05",
-    "last_seen": "2025-06-05",
-    "mentions": 1,
+    "last_seen": "2026-12-04",
+    "mentions": 2,
     "name": "Marvel",
     "type": "publisher"
   },
@@ -27573,6 +27576,38 @@
     "last_seen": "2026-06-16",
     "mentions": 2,
     "name": "Marvel's Blade",
+    "type": "game"
+  },
+  "marvels-guardians-of-the-galaxy": {
+    "aliases": [
+      "Marvel’s Guardians of the Galaxy"
+    ],
+    "fact_count": 0,
+    "first_seen": "2026-12-04",
+    "franchise": "guardians-of-the-galaxy",
+    "genres": [
+      "action-adventure"
+    ],
+    "last_seen": "2026-12-04",
+    "mentions": 1,
+    "name": "Marvel's Guardians of the Galaxy",
+    "type": "game"
+  },
+  "marvels-iron-man": {
+    "aliases": [
+      "EA’s Iron Man",
+      "Iron Man",
+      "Marvel’s Iron Man"
+    ],
+    "fact_count": 1,
+    "first_seen": "2026-12-04",
+    "franchise": "iron-man",
+    "genres": [
+      "action-adventure"
+    ],
+    "last_seen": "2026-12-04",
+    "mentions": 1,
+    "name": "Marvel's Iron Man",
     "type": "game"
   },
   "marvels-midnight-suns": {
@@ -28733,6 +28768,15 @@
     "mentions": 6,
     "name": "Metaphor: ReFantazio",
     "type": "game"
+  },
+  "methodical-games": {
+    "aliases": [],
+    "fact_count": 0,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "mentions": 1,
+    "name": "Methodical Games",
+    "type": "studio"
   },
   "metro": {
     "aliases": [],
@@ -30287,6 +30331,17 @@
     "last_seen": "2024-08-20",
     "mentions": 1,
     "name": "Motion Twin",
+    "type": "studio"
+  },
+  "motive": {
+    "aliases": [
+      "Motive Studio"
+    ],
+    "fact_count": 0,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "mentions": 1,
+    "name": "Motive",
     "type": "studio"
   },
   "motive-studio": {
@@ -32725,6 +32780,15 @@
     "name": "Olivier Courtemarche",
     "type": "person"
   },
+  "olivier-proulx": {
+    "aliases": [],
+    "fact_count": 0,
+    "first_seen": "2026-12-04",
+    "last_seen": "2026-12-04",
+    "mentions": 1,
+    "name": "Olivier Proulx",
+    "type": "person"
+  },
   "olliolli": {
     "aliases": [],
     "fact_count": 0,
@@ -33969,8 +34033,8 @@
     ],
     "fact_count": 0,
     "first_seen": "2024-05-01",
-    "last_seen": "2026-11-18",
-    "mentions": 243,
+    "last_seen": "2026-12-04",
+    "mentions": 244,
     "name": "PC",
     "type": "platform"
   },
@@ -35207,8 +35271,8 @@
     ],
     "fact_count": 4,
     "first_seen": "2024-05-01",
-    "last_seen": "2026-11-12",
-    "mentions": 107,
+    "last_seen": "2026-12-04",
+    "mentions": 108,
     "name": "PlayStation 5",
     "type": "platform"
   },
@@ -43637,12 +43701,12 @@
     "aliases": [],
     "fact_count": 0,
     "first_seen": "2026-11-16",
-    "franchise": "star-wars",
+    "franchise": "star-wars-battlefront",
     "genres": [
       "shooter"
     ],
-    "last_seen": "2026-11-16",
-    "mentions": 1,
+    "last_seen": "2026-12-04",
+    "mentions": 2,
     "name": "Star Wars Battlefront 2",
     "type": "game"
   },
@@ -49903,6 +49967,19 @@
     "name": "Titan Quest II",
     "type": "game"
   },
+  "titanfall": {
+    "aliases": [],
+    "fact_count": 0,
+    "first_seen": "2026-12-04",
+    "franchise": "titanfall",
+    "genres": [
+      "fps"
+    ],
+    "last_seen": "2026-12-04",
+    "mentions": 1,
+    "name": "Titanfall",
+    "type": "game"
+  },
   "tjodolf-sommestad": {
     "aliases": [],
     "fact_count": 0,
@@ -54986,9 +55063,9 @@
     ],
     "fact_count": 1,
     "first_seen": "2024-05-03",
-    "last_seen": "2026-10-22",
-    "mentions": 99,
-    "name": "Xbox Series X|S",
+    "last_seen": "2026-12-04",
+    "mentions": 100,
+    "name": "Xbox Series X/S",
     "type": "platform"
   },
   "xcom": {
