@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-07",
+  "source_sha256": null,
+  "schema_version": 1,
+  "enricher": "claude-code/cli",
+  "items": [
+    {
+      "ref": "main_news/dispatch-season-2-is-in-development-adhoc-studio-has-confirm",
+      "entities": {
+        "games": [
+          { "id": "dispatch", "name": "Dispatch", "aliases": [], "genres": ["adventure"], "franchise": "dispatch", "inferred": true }
+        ],
+        "studios": [
+          { "id": "adhoc-studio", "name": "AdHoc Studio", "aliases": [], "publisher": null, "inferred": false }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["announcement"],
+      "facts": [],
+      "summary": "AdHoc Studio has confirmed that a second season of Dispatch is in development, with first-season choices carrying over."
+    },
+    {
+      "ref": "main_news/classic-ps1-shooter-alien-trilogy-is-getting-a-remaster-by-n",
+      "entities": {
+        "games": [
+          { "id": "alien-trilogy", "name": "Alien Trilogy", "aliases": [], "genres": ["fps"], "franchise": "alien", "inferred": true }
+        ],
+        "studios": [
+          { "id": "nightdive-studios", "name": "Nightdive Studios", "aliases": [], "publisher": "atari", "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [
+          { "id": "playstation", "name": "PlayStation", "aliases": ["PS1"], "inferred": false },
+          { "id": "playstation-4", "name": "PlayStation 4", "aliases": ["PS4"], "inferred": false },
+          { "id": "playstation-5", "name": "PlayStation 5", "aliases": ["PS5"], "inferred": false },
+          { "id": "nintendo-switch", "name": "Nintendo Switch", "aliases": ["Switch"], "inferred": false },
+          { "id": "nintendo-switch-2", "name": "Nintendo Switch 2", "aliases": ["Switch 2"], "inferred": false },
+          { "id": "xbox-one", "name": "Xbox One", "aliases": ["Xbox"], "inferred": false },
+          { "id": "xbox-series-x-s", "name": "Xbox Series X|S", "aliases": ["Series S/X"], "inferred": false },
+          { "id": "pc", "name": "PC", "aliases": [], "inferred": false }
+        ],
+        "people": []
+      },
+      "event_tags": ["announcement", "remaster-remake"],
+      "facts": [],
+      "summary": "Nightdive Studios is remastering the classic PS1 shooter Alien Trilogy for release next year on PlayStation, Switch, Xbox and PC."
+    },
+    {
+      "ref": "main_news/godot-partner-firm-w4-games-donates-commercial-console-porti",
+      "entities": {
+        "games": [],
+        "studios": [
+          { "id": "w4-games", "name": "W4 Games", "aliases": [], "publisher": null, "inferred": false }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["partnership"],
+      "facts": [],
+      "summary": "Godot partner firm W4 Games has donated its commercial console porting technology to the Godot Foundation."
+    },
+    {
+      "ref": "business/pubg-creator-brendan-greene-s-studio-playerunknown-productio",
+      "entities": {
+        "games": [
+          { "id": "pubg-battlegrounds", "name": "PUBG", "aliases": ["PUBG"], "genres": ["battle-royale"], "franchise": "pubg", "inferred": true }
+        ],
+        "studios": [
+          { "id": "playerunknown-productions", "name": "PlayerUnknown Productions", "aliases": [], "publisher": null, "inferred": false }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": [
+          { "id": "brendan-greene", "name": "Brendan Greene", "aliases": [], "inferred": false }
+        ]
+      },
+      "event_tags": ["studio-closure"],
+      "facts": [],
+      "summary": "PlayerUnknown Productions, the studio founded by PUBG creator Brendan Greene, has filed for bankruptcy."
+    }
+  ]
+}
