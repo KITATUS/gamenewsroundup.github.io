@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-08",
+  "source_sha256": null,
+  "schema_version": 1,
+  "enricher": "claude-code/cli",
+  "items": [
+    {
+      "ref": "main_news/blizzard-confirms-blizzcon-will-return-to-california-in-2028",
+      "entities": {
+        "games": [],
+        "studios": [
+          { "id": "blizzard-entertainment", "name": "Blizzard Entertainment", "aliases": ["Blizzard"], "publisher": "microsoft", "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["showcase", "announcement"],
+      "facts": [],
+      "summary": "Blizzard confirmed BlizzCon will skip 2027 and return to California in 2028."
+    },
+    {
+      "ref": "main_news/the-ugly-sonic-cameo-in-the-chip-n-dale-movie-was-added-with",
+      "entities": {
+        "games": [
+          { "id": "sonic-the-hedgehog", "name": "Sonic the Hedgehog", "aliases": ["Ugly Sonic"], "genres": ["platformer"], "franchise": "sonic-the-hedgehog", "inferred": true }
+        ],
+        "studios": [],
+        "publishers": [
+          { "id": "sega", "name": "Sega", "aliases": [], "inferred": false }
+        ],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": [],
+      "facts": [],
+      "summary": "The director of the Chip 'n Dale movie says its 'Ugly Sonic' cameo was added without permission from Sega or Paramount."
+    },
+    {
+      "ref": "main_news/power-rangers-battle-for-the-grid-is-being-delisted-at-short",
+      "entities": {
+        "games": [
+          { "id": "power-rangers-battle-for-the-grid", "name": "Power Rangers: Battle for the Grid", "aliases": [], "genres": ["fighting"], "franchise": "power-rangers", "inferred": true }
+        ],
+        "studios": [
+          { "id": "nway", "name": "nWay", "aliases": [], "publisher": null, "inferred": false }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["delisting", "shutdown"],
+      "facts": [
+        {
+          "metric": "shutdown_date",
+          "value": "2026-12-31",
+          "unit": "date",
+          "currency": null,
+          "entity": "power-rangers-battle-for-the-grid",
+          "entity_type": "game",
+          "scope": "game",
+          "as_of": "2026-12-08",
+          "period": "point_in_time",
+          "direction": null,
+          "confidence": "high",
+          "quote": "online services will end on December 31",
+          "source": {
+            "name": "VGC",
+            "domain": "videogameschronicle.com",
+            "url": "https://www.videogameschronicle.com/news/power-rangers-battle-for-the-grid-is-being-delisted-at-short-notice-will-go-offline-later-this-month/"
+          }
+        }
+      ],
+      "summary": "Power Rangers: Battle for the Grid is being delisted at short notice, with its online services ending on 31 December 2026."
+    },
+    {
+      "ref": "main_news/epic-says-drake-s-fortnite-concert-attracted-over-19m-concur",
+      "entities": {
+        "games": [
+          { "id": "fortnite", "name": "Fortnite", "aliases": [], "genres": ["battle-royale", "shooter"], "franchise": "fortnite", "inferred": true }
+        ],
+        "studios": [
+          { "id": "epic-games", "name": "Epic Games", "aliases": ["Epic"], "publisher": null, "inferred": false }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": [
+          { "id": "drake", "name": "Drake", "aliases": [], "inferred": false }
+        ]
+      },
+      "event_tags": [],
+      "facts": [
+        {
+          "metric": "concurrent_players",
+          "value": 19000000,
+          "unit": "players",
+          "currency": null,
+          "entity": "fortnite",
+          "entity_type": "game",
+          "scope": "event",
+          "as_of": "2026-12-08",
+          "period": "point_in_time",
+          "direction": null,
+          "confidence": "medium",
+          "quote": "attracted over 19m concurrent users",
+          "source": {
+            "name": "GamesIndustry.biz",
+            "domain": "gamesindustry.biz",
+            "url": "https://www.gamesindustry.biz/epic-says-drakes-fortnite-concert-attracted-over-19m-concurrent-users-becoming-largest-event-in-games-history"
+          }
+        }
+      ],
+      "summary": "Epic says Drake's Fortnite concert drew over 19 million concurrent users, the largest event in the game's history."
+    },
+    {
+      "ref": "main_news/rockstar-donates-unique-body-of-gta-6-development-archive-to",
+      "entities": {
+        "games": [
+          { "id": "grand-theft-auto-vi", "name": "Grand Theft Auto VI", "aliases": ["GTA 6"], "genres": ["action-adventure", "open-world"], "franchise": "grand-theft-auto", "inferred": true }
+        ],
+        "studios": [
+          { "id": "rockstar-games", "name": "Rockstar Games", "aliases": ["Rockstar"], "publisher": "take-two-interactive", "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": [],
+      "facts": [],
+      "summary": "Rockstar has donated a body of GTA 6 development archive material to the National Library of France."
+    }
+  ]
+}
