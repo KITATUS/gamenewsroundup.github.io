@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-09",
+  "source_sha256": null,
+  "schema_version": 1,
+  "enricher": "claude-code/cli",
+  "items": [
+    {
+      "ref": "main_news/uk-preowned-retailer-cex-s-first-retro-and-import-game-store",
+      "entities": {
+        "games": [],
+        "studios": [],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": [],
+      "facts": [],
+      "summary": "UK pre-owned retailer CeX is opening its first retro and import game store in Birmingham this week."
+    },
+    {
+      "ref": "business/onimusha-way-of-the-sword-has-passed-2-million-sales",
+      "entities": {
+        "games": [
+          {
+            "id": "onimusha-way-of-the-sword",
+            "name": "Onimusha: Way of the Sword",
+            "aliases": [],
+            "genres": ["action-adventure"],
+            "franchise": "onimusha",
+            "inferred": true
+          }
+        ],
+        "studios": [],
+        "publishers": [
+          {
+            "id": "capcom",
+            "name": "Capcom",
+            "aliases": [],
+            "inferred": true
+          }
+        ],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["sales-milestone"],
+      "facts": [
+        {
+          "metric": "copies_sold",
+          "value": 2000000,
+          "unit": "copies",
+          "currency": null,
+          "entity": "onimusha-way-of-the-sword",
+          "entity_type": "game",
+          "scope": "game",
+          "as_of": "2026-12-09",
+          "period": "cumulative",
+          "direction": null,
+          "confidence": "high",
+          "quote": "Onimusha: Way of the Sword has passed 2 million sales",
+          "source": {
+            "name": "Eurogamer",
+            "domain": "eurogamer.net",
+            "url": "https://www.eurogamer.net/despite-being-mostly-overlooked-at-the-game-awards-capcom-has-just-announced-onimusha-way-of-the-sword-has-passed-2-million-sales"
+          }
+        }
+      ],
+      "summary": "Onimusha: Way of the Sword has passed 2 million sales."
+    },
+    {
+      "ref": "business/former-blizzard-cco-rob-pardo-has-announced-the-closure-of-h",
+      "entities": {
+        "games": [
+          {
+            "id": "arkheron",
+            "name": "Arkheron",
+            "aliases": [],
+            "genres": [],
+            "franchise": null,
+            "inferred": false
+          }
+        ],
+        "studios": [
+          {
+            "id": "bonfire-studios",
+            "name": "Bonfire Studios",
+            "aliases": [],
+            "publisher": null,
+            "inferred": false
+          }
+        ],
+        "publishers": [
+          {
+            "id": "blizzard-entertainment",
+            "name": "Blizzard Entertainment",
+            "aliases": ["Blizzard"],
+            "inferred": false
+          }
+        ],
+        "platforms": [],
+        "people": [
+          {
+            "id": "rob-pardo",
+            "name": "Rob Pardo",
+            "aliases": [],
+            "inferred": false
+          }
+        ]
+      },
+      "event_tags": ["studio-closure", "shutdown"],
+      "facts": [
+        {
+          "metric": "shutdown_date",
+          "value": "2026-12-31",
+          "unit": "date",
+          "currency": null,
+          "entity": "arkheron",
+          "entity_type": "game",
+          "scope": "game",
+          "as_of": "2026-12-09",
+          "period": "point_in_time",
+          "direction": null,
+          "confidence": "high",
+          "quote": "Its debut title Arkheron will go offline on December 31, 2026",
+          "source": {
+            "name": "GamesIndustry.biz",
+            "domain": "gamesindustry.biz",
+            "url": "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money"
+          }
+        }
+      ],
+      "summary": "Former Blizzard CCO Rob Pardo announced the closure of Bonfire Studios, whose debut game Arkheron will go offline on 31 December 2026."
+    }
+  ]
+}
