@@ -1,6 +1,12 @@
 {
-  "day_count": 650,
+  "day_count": 651,
   "days": [
+    {
+      "date": "2026-12-10",
+      "entities": 15,
+      "facts": 1,
+      "items": 5
+    },
     {
       "date": "2026-12-09",
       "entities": 6,
@@ -3902,16 +3908,16 @@
       "items": 7
     }
   ],
-  "entity_count": 4623,
-  "fact_count": 3052,
+  "entity_count": 4629,
+  "fact_count": 3053,
   "generated_from": "enriched/",
   "genre_totals": {
     "4x": 20,
     "action": 58,
-    "action-adventure": 1024,
+    "action-adventure": 1025,
     "action-platformer": 3,
     "action-rpg": 732,
-    "adventure": 372,
+    "adventure": 373,
     "arcade": 13,
     "battle-royale": 146,
     "beat-em-up": 2,
@@ -3958,7 +3964,7 @@
     "twin-stick-shooter": 1,
     "visual-novel": 34
   },
-  "item_count": 4270,
+  "item_count": 4275,
   "metric_totals": {
     "acquisition_price": 37,
     "announce_date": 11,
@@ -3983,7 +3989,7 @@
     "price": 264,
     "price_change_pct": 21,
     "profit": 151,
-    "release_date": 710,
+    "release_date": 711,
     "revenue": 444,
     "review_score": 3,
     "severance": 2,

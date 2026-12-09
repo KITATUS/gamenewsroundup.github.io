@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-10",
+  "source_sha256": null,
+  "schema_version": 1,
+  "enricher": "claude-code/cli",
+  "items": [
+    {
+      "ref": "main_news/an-official-twin-peaks-video-game-is-in-development-for-pc-a",
+      "entities": {
+        "games": [
+          { "id": "twin-peaks-the-game", "name": "Twin Peaks the Game", "aliases": ["Twin Peaks"], "genres": ["adventure"], "franchise": "twin-peaks", "inferred": true }
+        ],
+        "studios": [
+          { "id": "observer-interactive", "name": "Observer Interactive", "aliases": [], "publisher": null, "inferred": false }
+        ],
+        "publishers": [
+          { "id": "paramount-games-studio", "name": "Paramount Games Studio", "aliases": [], "inferred": false },
+          { "id": "pm-studios", "name": "PM Studios", "aliases": [], "inferred": false }
+        ],
+        "platforms": [
+          { "id": "pc", "name": "PC", "aliases": [], "inferred": false }
+        ],
+        "people": []
+      },
+      "event_tags": ["announcement"],
+      "facts": [],
+      "summary": "An official Twin Peaks video game is in development for PC and consoles by Observer Interactive, published by Paramount Games Studio and PM Studios."
+    },
+    {
+      "ref": "main_news/the-official-sonic-the-hedgehog-4-movie-trailer-shows-sonic",
+      "entities": {
+        "games": [],
+        "studios": [],
+        "publishers": [
+          { "id": "sega", "name": "Sega", "aliases": [], "inferred": true }
+        ],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["trailer", "release-date"],
+      "facts": [
+        {
+          "metric": "release_date",
+          "value": "2027-03-19",
+          "unit": "date",
+          "currency": null,
+          "entity": "sonic-the-hedgehog-4",
+          "entity_type": "product",
+          "scope": "product",
+          "as_of": "2026-12-10",
+          "period": "point_in_time",
+          "direction": null,
+          "confidence": "high",
+          "quote": "released in cinemas on March 19, 2027",
+          "source": { "name": "VGC", "domain": "videogameschronicle.com", "url": "https://www.videogameschronicle.com/news/the-official-sonic-the-hedgehog-4-movie-trailer-shows-sonic-tails-amy-knuckles-and-shadow-travelling-through-time/" }
+        }
+      ],
+      "summary": "The official trailer for the Sonic the Hedgehog 4 movie shows Sonic, Tails, Amy, Knuckles and Shadow travelling through time."
+    },
+    {
+      "ref": "main_news/south-of-midnight-is-being-adapted-into-a-tv-show-by-barack",
+      "entities": {
+        "games": [
+          { "id": "south-of-midnight", "name": "South of Midnight", "aliases": [], "genres": ["action-adventure"], "franchise": null, "inferred": true }
+        ],
+        "studios": [
+          { "id": "compulsion-games", "name": "Compulsion Games", "aliases": [], "publisher": "xbox-game-studios", "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": [
+          { "id": "barack-obama", "name": "Barack Obama", "aliases": ["Barack"], "inferred": false },
+          { "id": "michelle-obama", "name": "Michelle Obama", "aliases": [], "inferred": false },
+          { "id": "gina-prince-bythewood", "name": "Gina Prince-Bythewood", "aliases": [], "inferred": false }
+        ]
+      },
+      "event_tags": ["announcement"],
+      "facts": [],
+      "summary": "South of Midnight is being adapted into a TV show by Barack and Michelle Obama's production company."
+    },
+    {
+      "ref": "main_news/lucasarts-veteran-hal-barwood-has-passed-away-at-86",
+      "entities": {
+        "games": [],
+        "studios": [
+          { "id": "lucasarts", "name": "LucasArts", "aliases": [], "publisher": null, "inferred": false }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": [
+          { "id": "hal-barwood", "name": "Hal Barwood", "aliases": [], "inferred": false }
+        ]
+      },
+      "event_tags": [],
+      "facts": [],
+      "summary": "LucasArts veteran Hal Barwood has died at the age of 86."
+    },
+    {
+      "ref": "business/sony-gives-game-publishers-their-final-deadline-date-for-ord",
+      "entities": {
+        "games": [],
+        "studios": [],
+        "publishers": [
+          { "id": "sony-interactive-entertainment", "name": "Sony Interactive Entertainment", "aliases": ["Sony"], "inferred": false }
+        ],
+        "platforms": [
+          { "id": "playstation", "name": "PlayStation", "aliases": [], "inferred": false }
+        ],
+        "people": []
+      },
+      "event_tags": [],
+      "facts": [],
+      "summary": "Sony has given game publishers a final deadline of December 1, 2027 for ordering new PlayStation game discs."
+    }
+  ]
+}
