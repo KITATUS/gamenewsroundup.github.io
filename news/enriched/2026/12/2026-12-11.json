@@ -1,0 +1,423 @@
+{
+  "date": "2026-12-11",
+  "source_sha256": null,
+  "schema_version": 1,
+  "enricher": "claude-code/cli",
+  "items": [
+    {
+      "ref": "main_news/grand-theft-auto-vi-wins-game-of-the-year-at-the-game-awards",
+      "entities": {
+        "games": [
+          { "id": "grand-theft-auto-vi", "name": "Grand Theft Auto VI", "aliases": ["GTA VI", "GTA 6"], "genres": ["action-adventure", "open-world"], "franchise": "grand-theft-auto", "inferred": true }
+        ],
+        "studios": [
+          { "id": "rockstar-games", "name": "Rockstar Games", "aliases": [], "publisher": "take-two-interactive", "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["showcase"],
+      "facts": [],
+      "summary": "Grand Theft Auto VI won Game of the Year at The Game Awards 2026, taking eight awards in total."
+    },
+    {
+      "ref": "main_news/fromsoftware-reveals-its-next-game-armored-core-prisoner-s-v",
+      "entities": {
+        "games": [
+          { "id": "armored-core-prisoners-vigil", "name": "Armored Core: Prisoner’s Vigil", "aliases": [], "genres": ["tps"], "franchise": "armored-core", "inferred": true }
+        ],
+        "studios": [
+          { "id": "fromsoftware", "name": "FromSoftware", "aliases": [], "publisher": "kadokawa", "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [
+          { "id": "pc", "name": "PC", "aliases": [], "inferred": false },
+          { "id": "ps5", "name": "PlayStation 5", "aliases": ["PS5"], "inferred": false },
+          { "id": "xbox-series-xs", "name": "Xbox Series X|S", "aliases": ["Xbox Series S/X"], "inferred": false }
+        ],
+        "people": []
+      },
+      "event_tags": ["announcement", "reveal", "release-date"],
+      "facts": [
+        { "metric": "release_date", "value": "2027", "unit": "date", "currency": null, "entity": "armored-core-prisoners-vigil", "entity_type": "game", "scope": "game", "as_of": "2026-12-11", "period": "point_in_time", "direction": null, "confidence": "high", "quote": "The game is due for release on PC, PS5 and Xbox Series S/X in 2027", "source": { "name": "VGC", "domain": "videogameschronicle.com", "url": "https://www.videogameschronicle.com/news/fromsoftware-reveals-its-next-game-armored-core-prisoners-vigil/" } }
+      ],
+      "summary": "FromSoftware revealed its next game, Armored Core: Prisoner’s Vigil, due in 2027 on PC, PS5 and Xbox Series X|S."
+    },
+    {
+      "ref": "main_news/injustice-3-is-set-for-release-27th-april-on-pc-ps5-xbox-ser",
+      "entities": {
+        "games": [
+          { "id": "injustice-3", "name": "Injustice 3", "aliases": [], "genres": ["fighting"], "franchise": "injustice", "inferred": true }
+        ],
+        "studios": [
+          { "id": "netherrealm-studios", "name": "NetherRealm Studios", "aliases": [], "publisher": "warner-bros-games", "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [
+          { "id": "pc", "name": "PC", "aliases": [], "inferred": false },
+          { "id": "ps5", "name": "PlayStation 5", "aliases": ["PS5"], "inferred": false },
+          { "id": "xbox-series-xs", "name": "Xbox Series X|S", "aliases": ["Xbox Series S/X"], "inferred": false },
+          { "id": "nintendo-switch-2", "name": "Nintendo Switch 2", "aliases": ["Switch 2"], "inferred": false }
+        ],
+        "people": []
+      },
+      "event_tags": ["release-date", "reveal"],
+      "facts": [
+        { "metric": "release_date", "value": "2027-04-27", "unit": "date", "currency": null, "entity": "injustice-3", "entity_type": "game", "scope": "game", "as_of": "2026-12-11", "period": "point_in_time", "direction": null, "confidence": "medium", "quote": "set for release 27th April", "source": { "name": "Eurogamer", "domain": "eurogamer.net", "url": "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026" } }
+      ],
+      "summary": "Injustice 3 is set for release on 27 April on PC, PS5, Xbox Series X|S and Switch 2."
+    },
+    {
+      "ref": "main_news/cd-projekt-red-reveals-another-cyberpunk-tv-show-night-city",
+      "entities": {
+        "games": [
+          { "id": "cyberpunk", "name": "Cyberpunk", "aliases": [], "genres": ["action-rpg", "open-world"], "franchise": "cyberpunk", "inferred": true }
+        ],
+        "studios": [
+          { "id": "cd-projekt-red", "name": "CD Projekt Red", "aliases": [], "publisher": "cd-projekt", "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["announcement", "reveal"],
+      "facts": [
+        { "metric": "release_date", "value": "2027", "unit": "date", "currency": null, "entity": "cyberpunk-night-city-stories", "entity_type": "product", "scope": "product", "as_of": "2026-12-11", "period": "point_in_time", "direction": null, "confidence": "high", "quote": "The series will debut in 2027 on Netflix", "source": { "name": "Eurogamer", "domain": "eurogamer.net", "url": "https://www.eurogamer.net/cyberpunk-night-city-stories-reveal-cd-projekt-red-the-game-awards-2026" } }
+      ],
+      "summary": "CD Projekt Red revealed Cyberpunk: Night City Stories, an animated anthology TV series debuting on Netflix in 2027."
+    },
+    {
+      "ref": "main_news/amazon-s-secret-level-video-game-anthology-season-2-announce",
+      "entities": {
+        "games": [
+          { "id": "brawl-stars", "name": "Brawl Stars", "aliases": [], "genres": ["moba", "hero-shooter"], "franchise": null, "inferred": true },
+          { "id": "centipede", "name": "Centipede", "aliases": [], "genres": ["shooter"], "franchise": "centipede", "inferred": true },
+          { "id": "halo", "name": "Halo", "aliases": [], "genres": ["fps"], "franchise": "halo", "inferred": true },
+          { "id": "little-nightmares", "name": "Little Nightmares", "aliases": [], "genres": ["horror", "platformer", "puzzle"], "franchise": "little-nightmares", "inferred": true },
+          { "id": "metal-slug", "name": "Metal Slug", "aliases": [], "genres": ["shooter"], "franchise": "metal-slug", "inferred": true },
+          { "id": "pong", "name": "Pong", "aliases": [], "genres": ["sports"], "franchise": null, "inferred": true },
+          { "id": "replaced", "name": "Replaced", "aliases": [], "genres": ["platformer", "action-adventure"], "franchise": null, "inferred": true },
+          { "id": "slay-the-spire", "name": "Slay the Spire", "aliases": [], "genres": ["roguelike", "card"], "franchise": "slay-the-spire", "inferred": true },
+          { "id": "warcraft", "name": "Warcraft", "aliases": [], "genres": ["rts", "mmorpg"], "franchise": "warcraft", "inferred": true },
+          { "id": "warhammer-age-of-sigmar", "name": "Warhammer Age of Sigmar", "aliases": [], "genres": ["strategy"], "franchise": "warhammer", "inferred": true }
+        ],
+        "studios": [],
+        "publishers": [
+          { "id": "amazon", "name": "Amazon", "aliases": [], "inferred": false }
+        ],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["announcement"],
+      "facts": [
+        { "metric": "release_date", "value": "2027", "unit": "date", "currency": null, "entity": "secret-level-season-2", "entity_type": "product", "scope": "product", "as_of": "2026-12-11", "period": "point_in_time", "direction": null, "confidence": "medium", "quote": "The series is planned to release in Summer 2027 on Amazon Prime Video", "source": { "name": "Variety", "domain": "variety.com", "url": "https://variety.com/2026/tv/news/secret-level-season-2-slay-the-spire-halo-warcraft-episodes-1236971411/" } }
+      ],
+      "summary": "Amazon announced a second season of its video game anthology series Secret Level, planned for summer 2027 on Prime Video."
+    },
+    {
+      "ref": "main_news/judas-the-next-game-from-bioshock-creator-ken-levine-has-ret",
+      "entities": {
+        "games": [
+          { "id": "judas", "name": "Judas", "aliases": [], "genres": ["fps"], "franchise": null, "inferred": true },
+          { "id": "bioshock", "name": "BioShock", "aliases": [], "genres": ["fps"], "franchise": "bioshock", "inferred": true }
+        ],
+        "studios": [
+          { "id": "ghost-story-games", "name": "Ghost Story Games", "aliases": [], "publisher": "take-two-interactive", "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": [
+          { "id": "ken-levine", "name": "Ken Levine", "aliases": [], "inferred": false }
+        ]
+      },
+      "event_tags": ["trailer", "release-date"],
+      "facts": [
+        { "metric": "release_date", "value": "2027", "unit": "date", "currency": null, "entity": "judas", "entity_type": "game", "scope": "game", "as_of": "2026-12-11", "period": "point_in_time", "direction": null, "confidence": "high", "quote": "a 2027 release date", "source": { "name": "VGC", "domain": "videogameschronicle.com", "url": "https://www.videogameschronicle.com/news/judas-the-next-game-from-bioshock-creator-ken-levine-has-returned-with-a-trailer/" } }
+      ],
+      "summary": "Judas, the next game from BioShock creator Ken Levine, resurfaced with a new trailer and a 2027 release window."
+    },
+    {
+      "ref": "main_news/a-new-phoenix-wright-game-is-in-development-capcom-has-confi",
+      "entities": {
+        "games": [
+          { "id": "phoenix-wright", "name": "Phoenix Wright", "aliases": ["Ace Attorney"], "genres": ["adventure", "visual-novel"], "franchise": "ace-attorney", "inferred": true }
+        ],
+        "studios": [],
+        "publishers": [
+          { "id": "capcom", "name": "Capcom", "aliases": [], "inferred": false }
+        ],
+        "platforms": [
+          { "id": "nintendo-switch-2", "name": "Nintendo Switch 2", "aliases": [], "inferred": false },
+          { "id": "ps5", "name": "PlayStation 5", "aliases": ["PS5"], "inferred": false },
+          { "id": "xbox-series-xs", "name": "Xbox Series X|S", "aliases": ["Xbox Series S/X"], "inferred": false },
+          { "id": "pc", "name": "PC", "aliases": [], "inferred": false }
+        ],
+        "people": [
+          { "id": "shu-takumi", "name": "Shu Takumi", "aliases": [], "inferred": false }
+        ]
+      },
+      "event_tags": ["announcement"],
+      "facts": [],
+      "summary": "Capcom confirmed a new Phoenix Wright game is in development, with series creator Shu Takumi involved."
+    },
+    {
+      "ref": "main_news/star-wars-knights-of-the-old-republic-remake-trailer-confirm",
+      "entities": {
+        "games": [
+          { "id": "star-wars-knights-of-the-old-republic-remake", "name": "Star Wars Knights of the Old Republic Remake", "aliases": ["Star Wars Knights of the Old Republic", "KOTOR Remake"], "genres": ["rpg", "crpg"], "franchise": "star-wars", "inferred": true }
+        ],
+        "studios": [],
+        "publishers": [],
+        "platforms": [
+          { "id": "xbox-game-pass", "name": "Xbox Game Pass", "aliases": [], "inferred": false },
+          { "id": "nintendo-switch-2", "name": "Nintendo Switch 2", "aliases": [], "inferred": false },
+          { "id": "ps5", "name": "PlayStation 5", "aliases": ["PS5"], "inferred": false },
+          { "id": "xbox-series-xs", "name": "Xbox Series X|S", "aliases": ["Xbox Series S/X"], "inferred": false },
+          { "id": "pc", "name": "PC", "aliases": [], "inferred": false }
+        ],
+        "people": []
+      },
+      "event_tags": ["trailer", "remaster-remake", "release-date", "subscription"],
+      "facts": [
+        { "metric": "release_date", "value": "2027", "unit": "date", "currency": null, "entity": "star-wars-knights-of-the-old-republic-remake", "entity_type": "game", "scope": "game", "as_of": "2026-12-11", "period": "point_in_time", "direction": null, "confidence": "high", "quote": "The game is set to release in 2027 for Nintendo Switch 2, PS5, Xbox Series S/X and PC", "source": { "name": "VGC", "domain": "videogameschronicle.com", "url": "https://www.videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one/" } }
+      ],
+      "summary": "A new trailer for the Star Wars Knights of the Old Republic Remake confirmed a 2027 release, including day-one availability on Xbox Game Pass."
+    },
+    {
+      "ref": "main_news/forza-horizon-veterans-story-led-racing-game-clutch-gets-a-r",
+      "entities": {
+        "games": [
+          { "id": "clutch", "name": "Clutch", "aliases": [], "genres": ["racing"], "franchise": null, "inferred": false },
+          { "id": "forza-horizon", "name": "Forza Horizon", "aliases": [], "genres": ["racing", "open-world"], "franchise": "forza", "inferred": true }
+        ],
+        "studios": [],
+        "publishers": [],
+        "platforms": [
+          { "id": "pc", "name": "PC", "aliases": [], "inferred": false },
+          { "id": "ps5", "name": "PlayStation 5", "aliases": ["PS5"], "inferred": false },
+          { "id": "xbox-series-xs", "name": "Xbox Series X|S", "aliases": ["Xbox Series S/X"], "inferred": false }
+        ],
+        "people": []
+      },
+      "event_tags": ["release-date"],
+      "facts": [
+        { "metric": "release_date", "value": "2027-03-08", "unit": "date", "currency": null, "entity": "clutch", "entity_type": "game", "scope": "game", "as_of": "2026-12-11", "period": "point_in_time", "direction": null, "confidence": "high", "quote": "It's being released 8th March 2027 on PC, PS5, and Xbox Series S/X", "source": { "name": "Eurogamer", "domain": "eurogamer.net", "url": "https://www.eurogamer.net/clutch-release-date-tga-forza-horizon-racing-game" } }
+      ],
+      "summary": "Clutch, a story-led racing game from Forza Horizon veterans, will release on 8 March 2027 on PC, PS5 and Xbox Series X|S."
+    },
+    {
+      "ref": "main_news/final-fantasy-7-revelation-trailer-reveals-advent-children-i",
+      "entities": {
+        "games": [
+          { "id": "final-fantasy-7-revelation", "name": "Final Fantasy 7 Revelation", "aliases": ["Final Fantasy VII Revelation"], "genres": ["action-rpg", "jrpg"], "franchise": "final-fantasy", "inferred": true }
+        ],
+        "studios": [],
+        "publishers": [
+          { "id": "square-enix", "name": "Square Enix", "aliases": [], "inferred": true }
+        ],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["trailer"],
+      "facts": [],
+      "summary": "A new Final Fantasy 7 Revelation trailer revealed that the game will include Advent Children content."
+    },
+    {
+      "ref": "main_news/dead-rising-wreckoning-gets-surprise-the-game-awards-2026-re",
+      "entities": {
+        "games": [
+          { "id": "dead-rising-wreckoning", "name": "Dead Rising Wreckoning", "aliases": [], "genres": ["action-adventure", "survival-horror"], "franchise": "dead-rising", "inferred": true }
+        ],
+        "studios": [],
+        "publishers": [
+          { "id": "capcom", "name": "Capcom", "aliases": [], "inferred": true }
+        ],
+        "platforms": [
+          { "id": "pc", "name": "PC", "aliases": [], "inferred": false },
+          { "id": "ps5", "name": "PlayStation 5", "aliases": ["PS5"], "inferred": false },
+          { "id": "xbox-series-xs", "name": "Xbox Series X|S", "aliases": ["Xbox Series X/S"], "inferred": false },
+          { "id": "nintendo-switch-2", "name": "Nintendo Switch 2", "aliases": ["Switch 2"], "inferred": false }
+        ],
+        "people": []
+      },
+      "event_tags": ["announcement", "reveal", "showcase", "release-date"],
+      "facts": [
+        { "metric": "release_date", "value": "2028", "unit": "date", "currency": null, "entity": "dead-rising-wreckoning", "entity_type": "game", "scope": "game", "as_of": "2026-12-11", "period": "point_in_time", "direction": null, "confidence": "high", "quote": "Set for release in 2028 on PC, PS5, Xbox Series X/S and Switch 2", "source": { "name": "Eurogamer", "domain": "eurogamer.net", "url": "https://www.eurogamer.net/dead-rising-wreckoning-the-game-awards-2028" } }
+      ],
+      "summary": "Dead Rising Wreckoning was revealed by surprise at The Game Awards 2026 and is due in 2028 on PC, PS5, Xbox Series X|S and Switch 2."
+    },
+    {
+      "ref": "main_news/lady-gaga-announced-as-the-villain-of-the-witcher-iv",
+      "entities": {
+        "games": [
+          { "id": "the-witcher-iv", "name": "The Witcher IV", "aliases": ["The Witcher 4"], "genres": ["action-rpg", "open-world"], "franchise": "the-witcher", "inferred": true }
+        ],
+        "studios": [
+          { "id": "cd-projekt-red", "name": "CD Projekt Red", "aliases": [], "publisher": "cd-projekt", "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": [
+          { "id": "lady-gaga", "name": "Lady Gaga", "aliases": [], "inferred": false }
+        ]
+      },
+      "event_tags": ["announcement"],
+      "facts": [],
+      "summary": "Lady Gaga was announced as the villain of The Witcher IV."
+    },
+    {
+      "ref": "main_news/the-original-bioshock-is-getting-a-remake",
+      "entities": {
+        "games": [
+          { "id": "bioshock-remake", "name": "BioShock Remake", "aliases": ["BioShock"], "genres": ["fps"], "franchise": "bioshock", "inferred": true }
+        ],
+        "studios": [
+          { "id": "certain-affinity", "name": "Certain Affinity", "aliases": [], "publisher": null, "inferred": false }
+        ],
+        "publishers": [
+          { "id": "2k", "name": "2K", "aliases": [], "inferred": true }
+        ],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["announcement", "remaster-remake", "release-date"],
+      "facts": [
+        { "metric": "release_date", "value": "2028", "unit": "date", "currency": null, "entity": "bioshock-remake", "entity_type": "game", "scope": "game", "as_of": "2026-12-11", "period": "point_in_time", "direction": null, "confidence": "medium", "quote": "due for release early in 2028", "source": { "name": "Eurogamer", "domain": "eurogamer.net", "url": "https://www.eurogamer.net/bioshock-remake-game-awards-reveal-trailer" } }
+      ],
+      "summary": "A remake of the original BioShock, developed by Certain Affinity, was announced for early 2028."
+    },
+    {
+      "ref": "main_news/the-next-bioshock-sequel-bioshock-momento-mori-announced",
+      "entities": {
+        "games": [
+          { "id": "bioshock-memento-mori", "name": "BioShock Memento Mori", "aliases": ["Bioshock Momento Mori", "Memento Mori"], "genres": ["fps"], "franchise": "bioshock", "inferred": true }
+        ],
+        "studios": [
+          { "id": "lightkeeper", "name": "Lightkeeper", "aliases": ["Cloud Chamber"], "publisher": "2k", "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["announcement"],
+      "facts": [],
+      "summary": "The next BioShock sequel, BioShock Memento Mori, was announced from Lightkeeper (formerly Cloud Chamber), with no release date or platforms given."
+    },
+    {
+      "ref": "main_news/switch-2-exclusive-the-duskbloods-gets-a-release-date-march",
+      "entities": {
+        "games": [
+          { "id": "the-duskbloods", "name": "The Duskbloods", "aliases": [], "genres": ["action-rpg"], "franchise": null, "inferred": true }
+        ],
+        "studios": [
+          { "id": "fromsoftware", "name": "FromSoftware", "aliases": [], "publisher": "kadokawa", "inferred": true }
+        ],
+        "publishers": [
+          { "id": "nintendo", "name": "Nintendo", "aliases": [], "inferred": true }
+        ],
+        "platforms": [
+          { "id": "nintendo-switch-2", "name": "Nintendo Switch 2", "aliases": ["Switch 2"], "inferred": false }
+        ],
+        "people": []
+      },
+      "event_tags": ["release-date"],
+      "facts": [
+        { "metric": "release_date", "value": "2027-03", "unit": "date", "currency": null, "entity": "the-duskbloods", "entity_type": "game", "scope": "game", "as_of": "2026-12-11", "period": "point_in_time", "direction": null, "confidence": "high", "quote": "March 2027", "source": { "name": "VGC", "domain": "videogameschronicle.com", "url": "https://www.videogameschronicle.com/news/switch-2-exclusive-the-duskbloods-gets-a-release-date/" } }
+      ],
+      "summary": "Switch 2 exclusive The Duskbloods has been dated for March 2027."
+    },
+    {
+      "ref": "main_news/the-simpsons-hit-run-remake-has-been-confirmed-in-a-trailer",
+      "entities": {
+        "games": [
+          { "id": "the-simpsons-hit-run-remake", "name": "The Simpsons Hit & Run Remake", "aliases": ["The Simpsons Hit & Run"], "genres": ["action-adventure", "open-world", "racing"], "franchise": "the-simpsons", "inferred": true }
+        ],
+        "studios": [],
+        "publishers": [],
+        "platforms": [
+          { "id": "pc", "name": "PC", "aliases": [], "inferred": false },
+          { "id": "nintendo-switch-2", "name": "Nintendo Switch 2", "aliases": [], "inferred": false },
+          { "id": "ps5", "name": "PlayStation 5", "aliases": ["PS5"], "inferred": false },
+          { "id": "xbox-series-xs", "name": "Xbox Series X|S", "aliases": ["Xbox Series S/X"], "inferred": false }
+        ],
+        "people": []
+      },
+      "event_tags": ["announcement", "remaster-remake", "trailer", "release-date"],
+      "facts": [
+        { "metric": "release_date", "value": "2027", "unit": "date", "currency": null, "entity": "the-simpsons-hit-run-remake", "entity_type": "game", "scope": "game", "as_of": "2026-12-11", "period": "point_in_time", "direction": null, "confidence": "medium", "quote": "The game is planned for release in summer 2027 for PC, Nintendo Switch 2, PS5 and Xbox Series S/X", "source": { "name": "VGC", "domain": "videogameschronicle.com", "url": "https://www.videogameschronicle.com/news/the-simpsons-hit-run-remake-has-been-confirmed-in-a-trailer-parodying-the-game-awards/" } }
+      ],
+      "summary": "A remake of The Simpsons Hit & Run was confirmed in a trailer parodying The Game Awards, planned for summer 2027."
+    },
+    {
+      "ref": "main_news/spyro-a-realm-beyond-release-date-announced",
+      "entities": {
+        "games": [
+          { "id": "spyro-a-realm-beyond", "name": "Spyro: A Realm Beyond", "aliases": [], "genres": ["platformer"], "franchise": "spyro", "inferred": true }
+        ],
+        "studios": [],
+        "publishers": [],
+        "platforms": [
+          { "id": "xbox-series-xs", "name": "Xbox Series X|S", "aliases": ["Xbox Series S/X"], "inferred": false },
+          { "id": "ps5", "name": "PlayStation 5", "aliases": ["PS5"], "inferred": false },
+          { "id": "pc", "name": "PC", "aliases": [], "inferred": false },
+          { "id": "nintendo-switch-2", "name": "Nintendo Switch 2", "aliases": [], "inferred": false }
+        ],
+        "people": []
+      },
+      "event_tags": ["release-date"],
+      "facts": [
+        { "metric": "release_date", "value": "2027-04-02", "unit": "date", "currency": null, "entity": "spyro-a-realm-beyond", "entity_type": "game", "scope": "game", "as_of": "2026-12-11", "period": "point_in_time", "direction": null, "confidence": "high", "quote": "The game releases on April 2nd 2027 for Xbox Series S/X, PS5, PC and Nintendo Switch 2", "source": { "name": "VGC", "domain": "videogameschronicle.com", "url": "https://www.videogameschronicle.com/news/spyro-a-realm-beyond-gameplay-shown-for-the-first-time-as-release-date-also-confirmed/" } }
+      ],
+      "summary": "Spyro: A Realm Beyond will release on 2 April 2027 for Xbox Series X|S, PS5, PC and Nintendo Switch 2."
+    },
+    {
+      "ref": "main_news/it-takes-another-two-announced-at-the-game-awards",
+      "entities": {
+        "games": [
+          { "id": "it-takes-another-two", "name": "It Takes Another Two", "aliases": [], "genres": ["action-adventure", "platformer"], "franchise": "it-takes-two", "inferred": true }
+        ],
+        "studios": [
+          { "id": "hazelight-studios", "name": "Hazelight Studios", "aliases": [], "publisher": "electronic-arts", "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [
+          { "id": "pc", "name": "PC", "aliases": [], "inferred": false },
+          { "id": "xbox-series-xs", "name": "Xbox Series X|S", "aliases": ["Xbox Series S/X"], "inferred": false },
+          { "id": "ps5", "name": "PlayStation 5", "aliases": ["PS5"], "inferred": false },
+          { "id": "nintendo-switch-2", "name": "Nintendo Switch 2", "aliases": [], "inferred": false }
+        ],
+        "people": []
+      },
+      "event_tags": ["announcement", "showcase", "release-date"],
+      "facts": [
+        { "metric": "release_date", "value": "2028", "unit": "date", "currency": null, "entity": "it-takes-another-two", "entity_type": "game", "scope": "game", "as_of": "2026-12-11", "period": "point_in_time", "direction": null, "confidence": "high", "quote": "The game is set to release in 2028 for PC, Xbox Series S/X, PS5 and Nintendo Switch 2", "source": { "name": "VGC", "domain": "videogameschronicle.com", "url": "https://www.videogameschronicle.com/news/it-takes-another-two-announced-at-the-game-awards/" } }
+      ],
+      "summary": "It Takes Another Two was announced at The Game Awards for release in 2028 on PC, Xbox Series X|S, PS5 and Nintendo Switch 2."
+    },
+    {
+      "ref": "main_news/injustice-3-has-been-officially-confirmed",
+      "entities": {
+        "games": [
+          { "id": "injustice-3", "name": "Injustice 3", "aliases": [], "genres": ["fighting"], "franchise": "injustice", "inferred": true }
+        ],
+        "studios": [
+          { "id": "netherrealm-studios", "name": "NetherRealm Studios", "aliases": [], "publisher": "warner-bros-games", "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [
+          { "id": "pc", "name": "PC", "aliases": [], "inferred": false },
+          { "id": "xbox-series-xs", "name": "Xbox Series X|S", "aliases": ["Xbox Series S/X"], "inferred": false },
+          { "id": "nintendo-switch-2", "name": "Nintendo Switch 2", "aliases": [], "inferred": false },
+          { "id": "ps5", "name": "PlayStation 5", "aliases": ["PS5"], "inferred": false }
+        ],
+        "people": []
+      },
+      "event_tags": ["announcement", "release-date"],
+      "facts": [
+        { "metric": "release_date", "value": "2027-04-27", "unit": "date", "currency": null, "entity": "injustice-3", "entity_type": "game", "scope": "game", "as_of": "2026-12-11", "period": "point_in_time", "direction": null, "confidence": "high", "quote": "The game releases on the 27th April 2027 for PC, Xbox Series S/X, Nintendo Switch 2 and PS5", "source": { "name": "VGC", "domain": "videogameschronicle.com", "url": "https://www.videogameschronicle.com/news/injustice-3-has-been-officially-confirmed-with-an-april-2027-release-date/" } }
+      ],
+      "summary": "Injustice 3 has been officially confirmed for release on 27 April 2027 on PC, Xbox Series X|S, Nintendo Switch 2 and PS5."
+    }
+  ]
+}
