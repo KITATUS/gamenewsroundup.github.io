@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-14",
+  "source_sha256": null,
+  "schema_version": 1,
+  "enricher": "claude-code/cli",
+  "items": [
+    {
+      "ref": "main_news/eve-online-data-breach-exposes-players-character-names-and-f",
+      "entities": {
+        "games": [
+          { "id": "eve-online", "name": "Eve Online", "aliases": ["EVE Online"], "genres": ["mmorpg", "simulation"], "franchise": "eve", "inferred": true }
+        ],
+        "studios": [
+          { "id": "fenris-creations", "name": "Fenris Creations", "aliases": ["CCP Games"], "publisher": null, "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": [],
+      "facts": [],
+      "summary": "An Eve Online data breach exposed players' character names and, for some players, the real names of the people behind them."
+    },
+    {
+      "ref": "main_news/sega-wants-you-to-vote-on-which-classic-series-it-brings-bac",
+      "entities": {
+        "games": [],
+        "studios": [],
+        "publishers": [
+          { "id": "sega", "name": "Sega", "aliases": [], "inferred": false }
+        ],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["announcement"],
+      "facts": [],
+      "summary": "Sega is asking fans to vote on which classic series it should bring back into the spotlight in 2027."
+    },
+    {
+      "ref": "main_news/the-witcher-4-racks-up-1-million-wishlists-in-less-than-a-da",
+      "entities": {
+        "games": [
+          { "id": "the-witcher-4", "name": "The Witcher 4", "aliases": [], "genres": ["action-rpg", "open-world"], "franchise": "the-witcher", "inferred": true }
+        ],
+        "studios": [
+          { "id": "cd-projekt-red", "name": "CD Projekt Red", "aliases": [], "publisher": "cd-projekt", "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": [
+          { "id": "lady-gaga", "name": "Lady Gaga", "aliases": [], "inferred": false }
+        ]
+      },
+      "event_tags": ["reveal"],
+      "facts": [
+        {
+          "metric": "wishlists",
+          "value": 1000000,
+          "unit": "wishlists",
+          "currency": null,
+          "entity": "the-witcher-4",
+          "entity_type": "game",
+          "scope": "game",
+          "as_of": "2026-12-14",
+          "period": "cumulative",
+          "direction": null,
+          "confidence": "high",
+          "quote": "The Witcher 4 racks up 1 million wishlists in less than a day",
+          "source": { "name": "Eurogamer", "domain": "eurogamer.net", "url": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga" }
+        }
+      ],
+      "summary": "The Witcher 4 gathered 1 million wishlists in less than a day following a reveal featuring Lady Gaga."
+    },
+    {
+      "ref": "main_news/cyberpunk-2077-patch-2-51-adds-18-modders-into-the-game-s-cr",
+      "entities": {
+        "games": [
+          { "id": "cyberpunk-2077", "name": "Cyberpunk 2077", "aliases": [], "genres": ["action-rpg", "open-world", "fps"], "franchise": "cyberpunk", "inferred": true }
+        ],
+        "studios": [
+          { "id": "cd-projekt-red", "name": "CD Projekt Red", "aliases": [], "publisher": "cd-projekt", "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["update-patch"],
+      "facts": [],
+      "summary": "Cyberpunk 2077 patch 2.51 adds 18 modders to the game's credits for their contributions to the foundations, tooling or documentation of modding the game."
+    },
+    {
+      "ref": "main_news/acorn-computers-co-founder-chris-curry-passes-away-at-80",
+      "entities": {
+        "games": [],
+        "studios": [],
+        "publishers": [],
+        "platforms": [
+          { "id": "bbc-micro", "name": "BBC Micro", "aliases": [], "inferred": false }
+        ],
+        "people": [
+          { "id": "chris-curry", "name": "Chris Curry", "aliases": [], "inferred": false }
+        ]
+      },
+      "event_tags": [],
+      "facts": [],
+      "summary": "Chris Curry, co-founder of Acorn Computers, the company behind the BBC Micro and the ARM architecture, has died at 80."
+    },
+    {
+      "ref": "business/007-first-light-tops-5-million-sales",
+      "entities": {
+        "games": [
+          { "id": "007-first-light", "name": "007 First Light", "aliases": [], "genres": ["action-adventure", "stealth"], "franchise": "james-bond", "inferred": true }
+        ],
+        "studios": [
+          { "id": "io-interactive", "name": "IO Interactive", "aliases": ["IOI"], "publisher": "io-interactive", "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["sales-milestone"],
+      "facts": [
+        {
+          "metric": "copies_sold",
+          "value": 5000000,
+          "unit": "copies",
+          "currency": null,
+          "entity": "007-first-light",
+          "entity_type": "game",
+          "scope": "game",
+          "as_of": "2026-12-14",
+          "period": "cumulative",
+          "direction": null,
+          "confidence": "high",
+          "quote": "007 First Light tops 5 million sales",
+          "source": { "name": "Eurogamer", "domain": "eurogamer.net", "url": "https://www.eurogamer.net/007-first-light-5-million-copies-sold" }
+        }
+      ],
+      "summary": "007 First Light has surpassed 5 million sales."
+    },
+    {
+      "ref": "business/women-led-games-platform-launches-grant-program-for-women-le",
+      "entities": {
+        "games": [],
+        "studios": [],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["funding-investment"],
+      "facts": [],
+      "summary": "The Women-Led Games platform has launched a grant program for women-led and majority-women game studios."
+    },
+    {
+      "ref": "business/hitman-world-of-assassination-reaches-88m-players-and-surpas",
+      "entities": {
+        "games": [
+          { "id": "hitman-world-of-assassination", "name": "Hitman World of Assassination", "aliases": [], "genres": ["stealth", "action-adventure"], "franchise": "hitman", "inferred": true }
+        ],
+        "studios": [
+          { "id": "io-interactive", "name": "IO Interactive", "aliases": ["IOI"], "publisher": "io-interactive", "inferred": false }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["sales-milestone"],
+      "facts": [
+        {
+          "metric": "players_total",
+          "value": 88000000,
+          "unit": "players",
+          "currency": null,
+          "entity": "hitman-world-of-assassination",
+          "entity_type": "game",
+          "scope": "game",
+          "as_of": "2026-12-14",
+          "period": "cumulative",
+          "direction": null,
+          "confidence": "high",
+          "quote": "Hitman World of Assassination reaches 88m players",
+          "source": { "name": "GamesIndustry.biz", "domain": "gamesindustry.biz", "url": "https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold" }
+        },
+        {
+          "metric": "lifetime_unit_sales",
+          "value": 28000000,
+          "unit": "units",
+          "currency": null,
+          "entity": "hitman-world-of-assassination",
+          "entity_type": "game",
+          "scope": "game",
+          "as_of": "2026-12-14",
+          "period": "cumulative",
+          "direction": null,
+          "confidence": "high",
+          "quote": "surpasses 28m lifetime units sold",
+          "source": { "name": "GamesIndustry.biz", "domain": "gamesindustry.biz", "url": "https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold" }
+        }
+      ],
+      "summary": "Hitman World of Assassination has reached 88 million players and surpassed 28 million lifetime units sold."
+    }
+  ]
+}

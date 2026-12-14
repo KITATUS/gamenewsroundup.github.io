@@ -1,6 +1,12 @@
 {
-  "day_count": 652,
+  "day_count": 653,
   "days": [
+    {
+      "date": "2026-12-14",
+      "entities": 12,
+      "facts": 4,
+      "items": 8
+    },
     {
       "date": "2026-12-11",
       "entities": 50,
@@ -3914,15 +3920,15 @@
       "items": 7
     }
   ],
-  "entity_count": 4647,
-  "fact_count": 3067,
+  "entity_count": 4649,
+  "fact_count": 3071,
   "generated_from": "enriched/",
   "genre_totals": {
     "4x": 20,
     "action": 58,
-    "action-adventure": 1030,
+    "action-adventure": 1032,
     "action-platformer": 3,
-    "action-rpg": 736,
+    "action-rpg": 738,
     "adventure": 374,
     "arcade": 13,
     "battle-royale": 146,
@@ -3932,7 +3938,7 @@
     "crpg": 39,
     "extraction-shooter": 48,
     "fighting": 227,
-    "fps": 494,
+    "fps": 495,
     "grand-strategy": 1,
     "hero-shooter": 78,
     "horror": 138,
@@ -3942,9 +3948,9 @@
     "management": 1,
     "metroidvania": 60,
     "mmo": 50,
-    "mmorpg": 86,
+    "mmorpg": 87,
     "moba": 31,
-    "open-world": 469,
+    "open-world": 471,
     "party": 97,
     "platformer": 307,
     "puzzle": 160,
@@ -3955,11 +3961,11 @@
     "rts": 41,
     "sandbox": 104,
     "shooter": 500,
-    "simulation": 355,
+    "simulation": 356,
     "social-deduction": 1,
     "soulslike": 81,
     "sports": 168,
-    "stealth": 110,
+    "stealth": 112,
     "strategy": 191,
     "survival": 199,
     "survival-horror": 282,
@@ -3970,14 +3976,14 @@
     "twin-stick-shooter": 1,
     "visual-novel": 35
   },
-  "item_count": 4294,
+  "item_count": 4302,
   "metric_totals": {
     "acquisition_price": 37,
     "announce_date": 11,
     "chart_rank": 12,
     "concurrent_players": 13,
     "content_acquisition_cost": 2,
-    "copies_sold": 212,
+    "copies_sold": 213,
     "delay_to": 29,
     "development_budget": 13,
     "downloads": 28,
@@ -3986,11 +3992,11 @@
     "funding_raised": 67,
     "headcount": 28,
     "layoffs_count": 131,
-    "lifetime_unit_sales": 77,
+    "lifetime_unit_sales": 78,
     "metacritic": 1,
     "operating_income": 154,
     "peak_concurrent_players": 16,
-    "players_total": 76,
+    "players_total": 77,
     "playtime_hours": 8,
     "price": 264,
     "price_change_pct": 21,
@@ -4004,6 +4010,7 @@
     "subscriber_count": 2,
     "units_sold": 90,
     "viewers": 10,
-    "wages": 12
+    "wages": 12,
+    "wishlists": 1
   }
 }
