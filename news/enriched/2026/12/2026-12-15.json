@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-15",
+  "source_sha256": null,
+  "schema_version": 1,
+  "enricher": "claude-code/cli",
+  "items": [
+    {
+      "ref": "main_news/nintendo-s-updated-guidelines-seemingly-aim-to-tackle-low-ef",
+      "entities": {
+        "games": [],
+        "studios": [],
+        "publishers": [
+          { "id": "nintendo", "name": "Nintendo", "aliases": [], "inferred": false }
+        ],
+        "platforms": [
+          { "id": "nintendo-switch", "name": "Nintendo Switch", "aliases": ["Switch"], "inferred": false },
+          { "id": "nintendo-switch-2", "name": "Nintendo Switch 2", "aliases": ["Switch 2"], "inferred": false },
+          { "id": "nintendo-eshop", "name": "Nintendo eShop", "aliases": ["eShop"], "inferred": false }
+        ],
+        "people": []
+      },
+      "event_tags": [],
+      "facts": [],
+      "summary": "Nintendo has updated its guidelines in an apparent effort to tackle low-effort shovelware and copycat games on the Switch and Switch 2 eShop."
+    },
+    {
+      "ref": "business/power-rangers-battle-for-the-grid-developer-nway-is-shutting",
+      "entities": {
+        "games": [
+          { "id": "power-rangers-battle-for-the-grid", "name": "Power Rangers: Battle for the Grid", "aliases": [], "genres": ["fighting"], "franchise": "power-rangers", "inferred": true }
+        ],
+        "studios": [
+          { "id": "nway", "name": "nWay", "aliases": [], "publisher": "animoca-brands", "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["studio-closure"],
+      "facts": [],
+      "summary": "nWay, the developer of Power Rangers: Battle for the Grid, is shutting down."
+    },
+    {
+      "ref": "rumours/coin-master-developer-moon-active-reportedly-cutting-200-job",
+      "entities": {
+        "games": [
+          { "id": "coin-master", "name": "Coin Master", "aliases": [], "genres": [], "franchise": null, "inferred": true }
+        ],
+        "studios": [
+          { "id": "moon-active", "name": "Moon Active", "aliases": [], "publisher": null, "inferred": false }
+        ],
+        "publishers": [],
+        "platforms": [
+          { "id": "mobile", "name": "Mobile", "aliases": ["mobile"], "inferred": false }
+        ],
+        "people": []
+      },
+      "event_tags": ["layoffs", "rumour"],
+      "facts": [
+        {
+          "metric": "layoffs_count",
+          "value": 200,
+          "unit": "jobs",
+          "currency": null,
+          "entity": "moon-active",
+          "entity_type": "studio",
+          "scope": "studio",
+          "as_of": "2026-12-15",
+          "period": "point_in_time",
+          "direction": null,
+          "confidence": "medium",
+          "quote": "Moon Active reportedly cutting 200 jobs",
+          "source": {
+            "name": "GamesIndustry.biz",
+            "domain": "gamesindustry.biz",
+            "url": "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year"
+          }
+        },
+        {
+          "metric": "layoffs_count",
+          "value": 365,
+          "unit": "jobs",
+          "currency": null,
+          "entity": "moon-active",
+          "entity_type": "studio",
+          "scope": "studio",
+          "as_of": "2026-12-15",
+          "period": "annual",
+          "direction": null,
+          "confidence": "medium",
+          "quote": "bringing its 2026 total to around 365 jobs affected",
+          "source": {
+            "name": "GamesIndustry.biz",
+            "domain": "gamesindustry.biz",
+            "url": "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year"
+          }
+        }
+      ],
+      "summary": "Coin Master developer Moon Active is reportedly cutting 200 jobs despite a record revenue year."
+    }
+  ]
+}

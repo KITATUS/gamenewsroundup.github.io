@@ -1,6 +1,12 @@
 {
-  "day_count": 653,
+  "day_count": 654,
   "days": [
+    {
+      "date": "2026-12-15",
+      "entities": 9,
+      "facts": 2,
+      "items": 3
+    },
     {
       "date": "2026-12-14",
       "entities": 12,
@@ -3920,8 +3926,8 @@
       "items": 7
     }
   ],
-  "entity_count": 4649,
-  "fact_count": 3071,
+  "entity_count": 4650,
+  "fact_count": 3073,
   "generated_from": "enriched/",
   "genre_totals": {
     "4x": 20,
@@ -3937,7 +3943,7 @@
     "creature-collector": 1,
     "crpg": 39,
     "extraction-shooter": 48,
-    "fighting": 227,
+    "fighting": 228,
     "fps": 495,
     "grand-strategy": 1,
     "hero-shooter": 78,
@@ -3976,7 +3982,7 @@
     "twin-stick-shooter": 1,
     "visual-novel": 35
   },
-  "item_count": 4302,
+  "item_count": 4305,
   "metric_totals": {
     "acquisition_price": 37,
     "announce_date": 11,
@@ -3991,7 +3997,7 @@
     "event_date": 310,
     "funding_raised": 67,
     "headcount": 28,
-    "layoffs_count": 131,
+    "layoffs_count": 133,
     "lifetime_unit_sales": 78,
     "metacritic": 1,
     "operating_income": 154,
