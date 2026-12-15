@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-15",
-  "date": "2026-12-15",
+  "id": "2026-12-16",
+  "date": "2026-12-16",
   "title": "Game News Round-Up",
   "status": "published",
-  "published_at": "2026-12-14T22:10:35.459+00:00",
+  "published_at": "2026-12-15T21:13:20.913+00:00",
   "updated_at": null,
-  "summary": "Daily curated games-industry news digest for 15 December 2026.",
+  "summary": "Daily curated games-industry news digest for 16 December 2026.",
   "video": {
     "status": "none",
     "url": null,
@@ -19,13 +19,27 @@
       "label": "Game News Round-Up",
       "items": [
         {
-          "id": "nintendo-s-updated-guidelines-seemingly-aim-to-tackle-low-ef",
-          "title": "**Nintendo**'s updated guidelines seemingly aim to tackle low-effort shovelware and copycat games on the Switch and Switch 2 eShop",
+          "id": "game-accessibility-advocate-thomas-westin-passes-away",
+          "title": "Game accessibility advocate **Thomas Westin** passes away",
           "body": null,
-          "url": "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
+          "url": "https://www.gamedeveloper.com/design/obituary-game-accessibility-advocate-thomas-westin-passes-away",
           "source": {
-            "name": "Eurogamer",
-            "domain": "eurogamer.net"
+            "name": "Game Developer",
+            "domain": "gamedeveloper.com"
+          },
+          "metadata": {
+            "story_type": "confirmed",
+            "importance": "normal"
+          }
+        },
+        {
+          "id": "roblox-implements-pre-roll-ads-in-free-to-play-games-for-sma",
+          "title": "**Roblox** implements pre-roll ads in free-to-play games for small number of mobile users",
+          "body": null,
+          "url": "https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in-free-to-play-games-for-small-number-of-mobile-users",
+          "source": {
+            "name": "GamesIndustry.biz",
+            "domain": "gamesindustry.biz"
           },
           "metadata": {
             "story_type": "confirmed",
@@ -37,51 +51,53 @@
     {
       "id": "free_games_subscription",
       "label": "Free Games / Subscription",
-      "items": []
+      "items": [
+        {
+          "id": "three-more-snes-games-arrive-on-switch-online-dragon-view-mr",
+          "title": "Three more SNES games arrive on **Switch Online**: Dragon View, Mr Nutz and Umihara Kawase",
+          "body": null,
+          "url": "https://www.videogameschronicle.com/news/three-more-snes-games-arrive-on-switch-online-including-one-japanese-game-getting-its-first-western-release/",
+          "source": {
+            "name": "VGC",
+            "domain": "videogameschronicle.com"
+          },
+          "metadata": {
+            "story_type": "confirmed",
+            "importance": "normal"
+          },
+          "bullets": [
+            "Umihara Kawase is a platformer that was originally only released in Japan, meaning this is the first time the Super Famicom version has been officially released in the West"
+          ]
+        }
+      ]
     },
     {
       "id": "business",
       "label": "Business",
       "items": [
         {
-          "id": "power-rangers-battle-for-the-grid-developer-nway-is-shutting",
-          "title": "Power Rangers: Battle for the Grid developer **nWay** is shutting down",
+          "id": "ubisoft-appoints-roger-collum-as-general-manager-of-creative",
+          "title": "**Ubisoft** appoints Roger Collum as General Manager of Creative House 4, completing leadership lineup for new structure",
           "body": null,
-          "url": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
+          "url": "https://www.gamesindustry.biz/ubisoft-appoints-roger-collum-as-general-manager-of-creative-house-4-completing-leadership-lineup-for-new-structure",
           "source": {
-            "name": "Game Developer",
-            "domain": "gamedeveloper.com"
+            "name": "GamesIndustry.biz",
+            "domain": "gamesindustry.biz"
           },
           "metadata": {
             "story_type": "confirmed",
             "importance": "normal"
-          }
+          },
+          "bullets": [
+            "The former VP of Total War leads the business unit working on Anno, Prince of Persia, Rayman and Beyond Good & Evil"
+          ]
         }
       ]
     },
     {
       "id": "rumours",
       "label": "Rumours",
-      "items": [
-        {
-          "id": "coin-master-developer-moon-active-reportedly-cutting-200-job",
-          "title": "Coin Master developer **Moon Active** reportedly cutting 200 jobs despite record revenue year",
-          "body": null,
-          "url": "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year",
-          "source": {
-            "name": "GamesIndustry.biz",
-            "domain": "gamesindustry.biz"
-          },
-          "metadata": {
-            "story_type": "rumour",
-            "rumour_status": "rumour_pending_sources",
-            "importance": "normal"
-          },
-          "bullets": [
-            "If true, this would make the third round of layoffs at the Israeli mobile studio this year bringing its 2026 total to around 365 jobs affected"
-          ]
-        }
-      ]
+      "items": []
     }
   ]
 }

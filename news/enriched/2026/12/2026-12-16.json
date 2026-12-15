@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-16",
+  "source_sha256": null,
+  "schema_version": 1,
+  "enricher": "claude-code/cli",
+  "items": [
+    {
+      "ref": "main_news/game-accessibility-advocate-thomas-westin-passes-away",
+      "entities": {
+        "games": [],
+        "studios": [],
+        "publishers": [],
+        "platforms": [],
+        "people": [
+          { "id": "thomas-westin", "name": "Thomas Westin", "aliases": [], "inferred": false }
+        ]
+      },
+      "event_tags": [],
+      "facts": [],
+      "summary": "Game accessibility advocate Thomas Westin has passed away."
+    },
+    {
+      "ref": "main_news/roblox-implements-pre-roll-ads-in-free-to-play-games-for-sma",
+      "entities": {
+        "games": [
+          { "id": "roblox", "name": "Roblox", "aliases": [], "genres": ["sandbox"], "franchise": null, "inferred": true }
+        ],
+        "studios": [
+          { "id": "roblox-corporation", "name": "Roblox Corporation", "aliases": ["Roblox"], "publisher": null, "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [
+          { "id": "mobile", "name": "Mobile", "aliases": ["mobile"], "inferred": false }
+        ],
+        "people": []
+      },
+      "event_tags": [],
+      "facts": [],
+      "summary": "Roblox has begun showing pre-roll ads in free-to-play experiences for a small number of mobile users."
+    },
+    {
+      "ref": "free_games_subscription/three-more-snes-games-arrive-on-switch-online-dragon-view-mr",
+      "entities": {
+        "games": [
+          { "id": "dragon-view", "name": "Dragon View", "aliases": [], "genres": ["action-rpg"], "franchise": "drakkhen", "inferred": true },
+          { "id": "mr-nutz", "name": "Mr Nutz", "aliases": [], "genres": ["platformer"], "franchise": null, "inferred": true },
+          { "id": "umihara-kawase", "name": "Umihara Kawase", "aliases": [], "genres": ["platformer"], "franchise": "umihara-kawase", "inferred": false }
+        ],
+        "studios": [],
+        "publishers": [
+          { "id": "nintendo", "name": "Nintendo", "aliases": [], "inferred": true }
+        ],
+        "platforms": [
+          { "id": "nintendo-switch-online", "name": "Nintendo Switch Online", "aliases": ["Switch Online"], "inferred": false },
+          { "id": "snes", "name": "Super Nintendo Entertainment System", "aliases": ["SNES", "Super Famicom"], "inferred": false }
+        ],
+        "people": []
+      },
+      "event_tags": ["subscription", "release"],
+      "facts": [],
+      "summary": "Three more SNES games, Dragon View, Mr Nutz and Umihara Kawase, have been added to Nintendo Switch Online, with Umihara Kawase getting its first official Western release."
+    },
+    {
+      "ref": "business/ubisoft-appoints-roger-collum-as-general-manager-of-creative",
+      "entities": {
+        "games": [
+          { "id": "anno", "name": "Anno", "aliases": [], "genres": ["strategy", "simulation"], "franchise": "anno", "inferred": true },
+          { "id": "prince-of-persia", "name": "Prince of Persia", "aliases": [], "genres": ["action-adventure", "platformer"], "franchise": "prince-of-persia", "inferred": true },
+          { "id": "rayman", "name": "Rayman", "aliases": [], "genres": ["platformer"], "franchise": "rayman", "inferred": true },
+          { "id": "beyond-good-and-evil", "name": "Beyond Good & Evil", "aliases": [], "genres": ["action-adventure"], "franchise": "beyond-good-and-evil", "inferred": true },
+          { "id": "total-war", "name": "Total War", "aliases": [], "genres": ["strategy", "rts", "turn-based-strategy"], "franchise": "total-war", "inferred": true }
+        ],
+        "studios": [
+          { "id": "creative-house-4", "name": "Creative House 4", "aliases": [], "publisher": "ubisoft", "inferred": false },
+          { "id": "creative-assembly", "name": "Creative Assembly", "aliases": [], "publisher": "sega", "inferred": true }
+        ],
+        "publishers": [
+          { "id": "ubisoft", "name": "Ubisoft", "aliases": [], "inferred": false }
+        ],
+        "platforms": [],
+        "people": [
+          { "id": "roger-collum", "name": "Roger Collum", "aliases": [], "inferred": false }
+        ]
+      },
+      "event_tags": ["leadership-change"],
+      "facts": [],
+      "summary": "Ubisoft appointed former Total War VP Roger Collum as General Manager of Creative House 4, completing the leadership lineup for its new structure."
+    }
+  ]
+}
