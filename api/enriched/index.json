@@ -1,6 +1,12 @@
 {
-  "day_count": 655,
+  "day_count": 656,
   "days": [
+    {
+      "date": "2026-12-17",
+      "entities": 9,
+      "facts": 2,
+      "items": 4
+    },
     {
       "date": "2026-12-16",
       "entities": 19,
@@ -3932,13 +3938,13 @@
       "items": 7
     }
   ],
-  "entity_count": 4659,
-  "fact_count": 3073,
+  "entity_count": 4660,
+  "fact_count": 3075,
   "generated_from": "enriched/",
   "genre_totals": {
     "4x": 20,
     "action": 58,
-    "action-adventure": 1034,
+    "action-adventure": 1036,
     "action-platformer": 3,
     "action-rpg": 739,
     "adventure": 374,
@@ -3959,7 +3965,7 @@
     "looter-shooter": 1,
     "management": 1,
     "metroidvania": 60,
-    "mmo": 50,
+    "mmo": 51,
     "mmorpg": 87,
     "moba": 31,
     "open-world": 471,
@@ -3971,9 +3977,9 @@
     "roguelike": 169,
     "rpg": 251,
     "rts": 42,
-    "sandbox": 105,
+    "sandbox": 106,
     "shooter": 500,
-    "simulation": 357,
+    "simulation": 359,
     "social-deduction": 1,
     "soulslike": 81,
     "sports": 168,
@@ -3983,19 +3989,19 @@
     "survival-horror": 282,
     "tactical-shooter": 2,
     "tower-defense": 16,
-    "tps": 178,
+    "tps": 179,
     "turn-based-strategy": 90,
     "twin-stick-shooter": 1,
     "visual-novel": 35
   },
-  "item_count": 4309,
+  "item_count": 4313,
   "metric_totals": {
     "acquisition_price": 37,
     "announce_date": 11,
     "chart_rank": 12,
     "concurrent_players": 13,
     "content_acquisition_cost": 2,
-    "copies_sold": 213,
+    "copies_sold": 214,
     "delay_to": 29,
     "development_budget": 13,
     "downloads": 28,
@@ -4013,7 +4019,7 @@
     "price": 264,
     "price_change_pct": 21,
     "profit": 151,
-    "release_date": 725,
+    "release_date": 726,
     "revenue": 444,
     "review_score": 3,
     "severance": 2,

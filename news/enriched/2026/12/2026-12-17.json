@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-17",
+  "source_sha256": null,
+  "schema_version": 1,
+  "enricher": "claude-code/cli",
+  "items": [
+    {
+      "ref": "main_news/11-years-later-star-citizen-spin-off-squadron-42-gets-a-rele",
+      "entities": {
+        "games": [
+          { "id": "squadron-42", "name": "Squadron 42", "aliases": [], "genres": ["simulation", "action-adventure"], "franchise": "star-citizen", "inferred": true },
+          { "id": "star-citizen", "name": "Star Citizen", "aliases": [], "genres": ["simulation", "mmo"], "franchise": "star-citizen", "inferred": true }
+        ],
+        "studios": [
+          { "id": "cloud-imperium-games", "name": "Cloud Imperium Games", "aliases": [], "publisher": null, "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["release-date"],
+      "facts": [
+        {
+          "metric": "release_date",
+          "value": "2027-06-30",
+          "unit": "date",
+          "currency": null,
+          "entity": "squadron-42",
+          "entity_type": "game",
+          "scope": "game",
+          "as_of": "2026-12-17",
+          "period": "point_in_time",
+          "direction": null,
+          "confidence": "high",
+          "quote": "30th June 2027",
+          "source": { "name": "Eurogamer", "domain": "eurogamer.net", "url": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors" }
+        }
+      ],
+      "summary": "Star Citizen spin-off Squadron 42 has been given a release date of 30 June 2027, 11 years after its original planned launch."
+    },
+    {
+      "ref": "main_news/s-box-is-now-free-to-play",
+      "entities": {
+        "games": [
+          { "id": "sbox", "name": "S&Box", "aliases": ["S&Box"], "genres": ["sandbox"], "franchise": null, "inferred": true }
+        ],
+        "studios": [
+          { "id": "facepunch-studios", "name": "Facepunch Studios", "aliases": [], "publisher": null, "inferred": true }
+        ],
+        "publishers": [],
+        "platforms": [
+          { "id": "steam", "name": "Steam", "aliases": [], "inferred": true }
+        ],
+        "people": []
+      },
+      "event_tags": ["price-change"],
+      "facts": [],
+      "summary": "S&Box is now free to play."
+    },
+    {
+      "ref": "main_news/jingle-jam-2026-raises-over-3-8m-in-two-weeks-of-gaming-for",
+      "entities": {
+        "games": [],
+        "studios": [],
+        "publishers": [
+          { "id": "yogscast", "name": "The Yogscast", "aliases": [], "inferred": true }
+        ],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": [],
+      "facts": [],
+      "summary": "The Jingle Jam 2026 charity gaming event raised over £3.8 million across two weeks."
+    },
+    {
+      "ref": "business/pragmata-has-sold-over-3-million-copies-so-far",
+      "entities": {
+        "games": [
+          { "id": "pragmata", "name": "Pragmata", "aliases": [], "genres": ["action-adventure", "tps"], "franchise": null, "inferred": true }
+        ],
+        "studios": [],
+        "publishers": [
+          { "id": "capcom", "name": "Capcom", "aliases": [], "inferred": true }
+        ],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["sales-milestone"],
+      "facts": [
+        {
+          "metric": "copies_sold",
+          "value": 3000000,
+          "unit": "copies",
+          "currency": null,
+          "entity": "pragmata",
+          "entity_type": "game",
+          "scope": "game",
+          "as_of": "2026-12-17",
+          "period": "cumulative",
+          "direction": null,
+          "confidence": "medium",
+          "quote": "Pragmata has sold over 3 million copies so far",
+          "source": { "name": "Eurogamer", "domain": "eurogamer.net", "url": "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom" }
+        }
+      ],
+      "summary": "Pragmata has sold more than 3 million copies to date."
+    }
+  ]
+}

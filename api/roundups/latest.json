@@ -1,11 +1,11 @@
 {
-  "id": "2026-12-16",
-  "date": "2026-12-16",
+  "id": "2026-12-17",
+  "date": "2026-12-17",
   "title": "Game News Round-Up",
   "status": "published",
-  "published_at": "2026-12-15T21:13:20.913+00:00",
+  "published_at": "2026-12-16T22:32:48.166+00:00",
   "updated_at": null,
-  "summary": "Daily curated games-industry news digest for 16 December 2026.",
+  "summary": "Daily curated games-industry news digest for 17 December 2026.",
   "video": {
     "status": "none",
     "url": null,
@@ -19,13 +19,13 @@
       "label": "Game News Round-Up",
       "items": [
         {
-          "id": "game-accessibility-advocate-thomas-westin-passes-away",
-          "title": "Game accessibility advocate **Thomas Westin** passes away",
+          "id": "11-years-later-star-citizen-spin-off-squadron-42-gets-a-rele",
+          "title": "11 years later, Star Citizen spin-off **Squadron 42** gets a release date; 30th June 2027",
           "body": null,
-          "url": "https://www.gamedeveloper.com/design/obituary-game-accessibility-advocate-thomas-westin-passes-away",
+          "url": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
           "source": {
-            "name": "Game Developer",
-            "domain": "gamedeveloper.com"
+            "name": "Eurogamer",
+            "domain": "eurogamer.net"
           },
           "metadata": {
             "story_type": "confirmed",
@@ -33,13 +33,27 @@
           }
         },
         {
-          "id": "roblox-implements-pre-roll-ads-in-free-to-play-games-for-sma",
-          "title": "**Roblox** implements pre-roll ads in free-to-play games for small number of mobile users",
+          "id": "s-box-is-now-free-to-play",
+          "title": "**S&Box** is now Free to Play",
           "body": null,
-          "url": "https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in-free-to-play-games-for-small-number-of-mobile-users",
+          "url": "https://store.steampowered.com/news/app/590830/view/699909759597283363",
           "source": {
-            "name": "GamesIndustry.biz",
-            "domain": "gamesindustry.biz"
+            "name": "Steam",
+            "domain": "store.steampowered.com"
+          },
+          "metadata": {
+            "story_type": "confirmed",
+            "importance": "normal"
+          }
+        },
+        {
+          "id": "jingle-jam-2026-raises-over-3-8m-in-two-weeks-of-gaming-for",
+          "title": "**Jingle Jam** 2026 Raises Over £3.8M in Two Weeks of Gaming for Good",
+          "body": null,
+          "url": "https://www.gamespress.com/en-US/Jingle-Jam-2026-Raises-Over-38M-in-Two-Weeks-of-Gaming-for-Good",
+          "source": {
+            "name": "GamesPress",
+            "domain": "gamespress.com"
           },
           "metadata": {
             "story_type": "confirmed",
@@ -51,46 +65,25 @@
     {
       "id": "free_games_subscription",
       "label": "Free Games / Subscription",
-      "items": [
-        {
-          "id": "three-more-snes-games-arrive-on-switch-online-dragon-view-mr",
-          "title": "Three more SNES games arrive on **Switch Online**: Dragon View, Mr Nutz and Umihara Kawase",
-          "body": null,
-          "url": "https://www.videogameschronicle.com/news/three-more-snes-games-arrive-on-switch-online-including-one-japanese-game-getting-its-first-western-release/",
-          "source": {
-            "name": "VGC",
-            "domain": "videogameschronicle.com"
-          },
-          "metadata": {
-            "story_type": "confirmed",
-            "importance": "normal"
-          },
-          "bullets": [
-            "Umihara Kawase is a platformer that was originally only released in Japan, meaning this is the first time the Super Famicom version has been officially released in the West"
-          ]
-        }
-      ]
+      "items": []
     },
     {
       "id": "business",
       "label": "Business",
       "items": [
         {
-          "id": "ubisoft-appoints-roger-collum-as-general-manager-of-creative",
-          "title": "**Ubisoft** appoints Roger Collum as General Manager of Creative House 4, completing leadership lineup for new structure",
+          "id": "pragmata-has-sold-over-3-million-copies-so-far",
+          "title": "**Pragmata** has sold over 3 million copies so far",
           "body": null,
-          "url": "https://www.gamesindustry.biz/ubisoft-appoints-roger-collum-as-general-manager-of-creative-house-4-completing-leadership-lineup-for-new-structure",
+          "url": "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom",
           "source": {
-            "name": "GamesIndustry.biz",
-            "domain": "gamesindustry.biz"
+            "name": "Eurogamer",
+            "domain": "eurogamer.net"
           },
           "metadata": {
             "story_type": "confirmed",
             "importance": "normal"
-          },
-          "bullets": [
-            "The former VP of Total War leads the business unit working on Anno, Prince of Persia, Rayman and Beyond Good & Evil"
-          ]
+          }
         }
       ]
     },
