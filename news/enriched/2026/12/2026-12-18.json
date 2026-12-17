@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-18",
+  "source_sha256": null,
+  "schema_version": 1,
+  "enricher": "claude-code/cli",
+  "items": [
+    {
+      "ref": "main_news/the-game-awards-hit-record-205-million-global-livestreams",
+      "entities": {
+        "games": [],
+        "studios": [],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["showcase"],
+      "facts": [
+        {
+          "metric": "viewers",
+          "value": 205000000,
+          "unit": "livestreams",
+          "currency": null,
+          "entity": "the-game-awards",
+          "entity_type": "product",
+          "scope": "event",
+          "as_of": "2026-12-18",
+          "period": "point_in_time",
+          "direction": null,
+          "confidence": "medium",
+          "quote": "The Game Awards Hit Record 205 Million Global Livestreams",
+          "source": {
+            "name": "Variety",
+            "domain": "variety.com",
+            "url": "https://variety.com/2026/tv/news/game-awards-viewership-205-million-livesterams-1236977961/"
+          }
+        }
+      ],
+      "summary": "The Game Awards 2026 reached a record 205 million global livestreams."
+    },
+    {
+      "ref": "main_news/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo-ha",
+      "entities": {
+        "games": [
+          {
+            "id": "myst",
+            "name": "Myst",
+            "aliases": [],
+            "genres": ["adventure", "puzzle"],
+            "franchise": "myst",
+            "inferred": true
+          }
+        ],
+        "studios": [
+          {
+            "id": "cyan-worlds",
+            "name": "Cyan Worlds",
+            "aliases": [],
+            "publisher": null,
+            "inferred": false
+          }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": [
+          {
+            "id": "rand-miller",
+            "name": "Rand Miller",
+            "aliases": ["Rand"],
+            "inferred": false
+          },
+          {
+            "id": "hannah-gamiel",
+            "name": "Hannah Gamiel",
+            "aliases": [],
+            "inferred": false
+          }
+        ]
+      },
+      "event_tags": ["leadership-change"],
+      "facts": [],
+      "summary": "Myst creator Rand Miller has retired as CEO of Cyan Worlds, with Hannah Gamiel taking over as CEO while continuing to run the studio's day-to-day operations."
+    },
+    {
+      "ref": "main_news/gamemaker-announces-layoffs-to-provide-a-more-sustainable-fu",
+      "entities": {
+        "games": [],
+        "studios": [
+          {
+            "id": "gamemaker",
+            "name": "GameMaker",
+            "aliases": [],
+            "publisher": "opera",
+            "inferred": true
+          }
+        ],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": ["layoffs"],
+      "facts": [],
+      "summary": "GameMaker has made an unspecified number of staff redundant, saying it will continue with a smaller core team to secure a more sustainable future for its cross-platform engine."
+    },
+    {
+      "ref": "other_notes/and-that-is-a-wrap-on-the-game-news-round-up-for-2026-thank",
+      "entities": {
+        "games": [],
+        "studios": [],
+        "publishers": [],
+        "platforms": [],
+        "people": []
+      },
+      "event_tags": [],
+      "facts": [],
+      "summary": "The Game News Round-Up closes out 2026 with thanks to readers and holiday wishes, promising to return next year."
+    }
+  ]
+}
